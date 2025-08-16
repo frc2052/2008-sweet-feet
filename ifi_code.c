@@ -57,7 +57,7 @@ void Default_Routine(void)
   *--------------------------------------------------------------------------
   *   This maps the joystick axes to specific PWM outputs.
   */
-  pwm01 = p1_y;
+ /* pwm01 = p1_y;
   pwm02 = p2_y;   
   pwm03 = p3_y;   
   pwm04 = p4_y;   
@@ -68,7 +68,8 @@ void Default_Routine(void)
   pwm09 = p1_wheel;
   pwm10 = p2_wheel;   
   pwm11 = p3_wheel;   
-  pwm12 = p4_wheel;   
+  pwm12 = p4_wheel;  
+*/ 
   
  /*---------- 1 Joystick Drive ----------------------------------------------
   *--------------------------------------------------------------------------
@@ -83,19 +84,19 @@ void Default_Routine(void)
   p1_x = 255 - p1_y;
   p1_y = 255 - pwm05;
 
-  pwm13 = pwm14 = Limit_Mix(2000 + p1_y + p1_x - 127);
-  pwm15 = pwm16 = Limit_Mix(2000 + p1_y - p1_x + 127);
+  pwm01 = pwm03 = Limit_Mix(2000 + p1_y + p1_x - 127);
+  pwm02 = pwm04 = Limit_Mix(2000 + p1_y - p1_x + 127);
   
  /*---------- Buttons to Relays----------------------------------------------
   *--------------------------------------------------------------------------
   *  This default code maps the joystick buttons to specific relay outputs.  
   *  Relays 1 and 2 use limit switches to stop the movement in one direction.
   *  The & used below is the C symbol for AND                                
-  
-  relay1_fwd = p1_sw_trig & rc_dig_in01;  /* FWD only if switch1 is not closed.
-  relay1_rev = p1_sw_top  & rc_dig_in02;  /* REV only if switch2 is not closed. 
-  relay2_fwd = p2_sw_trig & rc_dig_in03;  /* FWD only if switch3 is not closed. 
-  relay2_rev = p2_sw_top  & rc_dig_in04;  /* REV only if switch4 is not closed. 
+  */
+  relay1_fwd = p1_sw_trig & rc_dig_in01;  /* FWD only if switch1 is not closed. */
+  relay1_rev = p1_sw_top  & rc_dig_in02;  /* REV only if switch2 is not closed. */
+  relay2_fwd = p2_sw_trig & rc_dig_in03;  /* FWD only if switch3 is not closed. */
+  relay2_rev = p2_sw_top  & rc_dig_in04;  /* REV only if switch4 is not closed. */
   relay3_fwd = p3_sw_trig;
   relay3_rev = p3_sw_top;
   relay4_fwd = p4_sw_trig;
@@ -141,25 +142,66 @@ void Default_Routine(void)
 *	COMMENTS:
 *
 *******************************************************************************/
-/* void Update_OI_LEDs(void)
+void Update_OI_LEDs(void)
 {
 	if(user_display_mode == 0)
 	{
-		// joystick is in full reverse position
-      		Pwm1_green = 1;		// turn PWM1 green LED off
-      		Pwm1_red = 1;		// turn PWM1 red LED on				// joystick is in neutral position
+		// update the "PWM 1" LED
+    	if(p1_y >= 0 && p1_y <= 56)
+    	{						// joystick is in full reverse position
+      		Pwm1_green = 0;		// turn PWM1 green LED off
+      		Pwm1_red = 1;		// turn PWM1 red LED on
+		}
+		else if(p1_y >= 125 && p1_y <= 129)
+		{						// joystick is in neutral position
+			Pwm1_green = 1;		// turn PWM1 green LED on
+			Pwm1_red = 1;		// turn PWM1 red LED on
+		}
+		else if(p1_y >= 216 && p1_y <= 255)
+		{						// joystick is in full forward position
+			Pwm1_green = 1;		// turn PWM1 green LED on
+			Pwm1_red = 0;		// turn PWM1 red LED off
+		}
+		else
+		{						// in either forward or reverse position
+			Pwm1_green = 0;		// turn PWM1 green LED off
+			Pwm1_red = 0;		// turn PWM1 red LED off
+		}
+
+		// update the "PWM 2" LED
+		if(p2_y >= 0 && p2_y <= 56)
+		{						// joystick is in full reverse position
+			Pwm2_green = 0;		// turn pwm2 green LED off
+			Pwm2_red = 1;		// turn pwm2 red LED on
+		}
+		else if(p2_y >= 125 && p2_y <= 129)
+		{						// joystick is in neutral position
 			Pwm2_green = 1;		// turn PWM2 green LED on
 			Pwm2_red = 1;		// turn PWM2 red LED on
+		}
+		else if(p2_y >= 216 && p2_y <= 255)
+		{						// joystick is in full forward position
+			Pwm2_green = 1;		// turn PWM2 green LED on
+			Pwm2_red = 0;		// turn PWM2 red LED off
+		}
+		else
+		{						// in either forward or reverse position
+			Pwm2_green = 0;		// turn PWM2 green LED off
+			Pwm2_red = 0;		// turn PWM2 red LED off
+		}
+
+		// update the "Relay 1" and "Relay 2" LEDs
 		Relay1_green = relay1_fwd;	// LED is on when Relay 1 is FWD
 		Relay1_red = relay1_rev;	// LED is on when Relay 1 is REV
 		Relay2_green = relay2_fwd;	// LED is on when Relay 2 is FWD
 		Relay2_red = relay2_rev;	// LED is on when Relay 2 is REV
-	// update the "Switch 1", "Switch 2" and "Switch 3" LEDs
-	Switch1_LED = !(int)rc_dig_in01;
-	Switch2_LED = !(int)rc_dig_in02;
-	Switch3_LED = !(int)rc_dig_in03;
+
+		// update the "Switch 1", "Switch 2" and "Switch 3" LEDs
+		Switch1_LED = 0;
+		Switch2_LED = 1;
+		Switch3_LED = 0;
 	}
-  	else  /* User Mode is On - displays data in OI 4-digit display
+  	else  /* User Mode is On - displays data in OI 4-digit display*/
 	{
 		User_Mode_byte = backup_voltage * 10;
 	}

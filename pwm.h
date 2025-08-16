@@ -2,9 +2,9 @@
 *
 *	TITLE:		pwm.h 
 *
-*	VERSION:	0.1 (Beta)                           
+*	VERSION:	0.2 (Beta)                           
 *
-*	DATE:		29-Dec-2006
+*	DATE:		19-Jan-2008
 *
 *	AUTHOR:		R. Kevin Watson
 *				kevinw@jpl.nasa.gov
@@ -33,10 +33,12 @@
 *	DATE         REV  DESCRIPTION
 *	-----------  ---  ----------------------------------------------------------
 *	29-Dec-2006  0.1  RKW - Original code.
+*	19-Jan-2008  0.2  RKW - Modified PWM() to execute faster by using unsigned
+*	                  interger calculations instead of signed integer.
 *
 *******************************************************************************/
-#ifndef _PWM_H
-#define _PWM_H
+#ifndef _pwm_h
+#define _pwm_h
 
 // These values define how much each respective PWM output 
 // pulse will increase or decrease relative to the center/

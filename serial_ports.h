@@ -1,6 +1,6 @@
 /*******************************************************************************
 *
-*	TITLE:		serial_ports.h 
+*	TITLE:		serial_ports.c 
 *
 *	VERSION:	0.5 (Beta)                           
 *
@@ -9,13 +9,19 @@
 *	AUTHOR:		R. Kevin Watson
 *				kevinw@jpl.nasa.gov
 *
-*	COMMENTS:	You are free to use this source code for any non-commercial
+*	COMMENTS:	The source code in this file implements a fully buffered,
+*				interrupt-driven serial port driver that can be used with
+*				the on-board serial ports.
+*
+*				This version is compatible with Microchip C18 3.0+ only.
+*
+*				You are free to use this source code for any non-commercial
 *				use. Please do not make copies of this source code, modified
-*				or un-modified, publicly available on the internet or elsewhere
-*				without permission. Thanks.
+*				or un-modified, publicly available on the internet or
+*				elsewhere without permission. Thanks.
 *
 *				Copyright ©2004-2008 R. Kevin Watson. All rights are reserved.
-*
+*		
 ********************************************************************************
 *
 *	CHANGE LOG:
@@ -34,12 +40,12 @@
 *	01-Jan-2008  0.5  RKW - Modified code to accept a baud rate when calling
 *	                  the Init_Serial_Port_One() and Init_Serial_Port_Two()
 *	                  functions.
-*	01-Jan-2008  0.5  RKW - Modified ISRs to use new the new #pragma tmpdata
-*	                  functionality in C18 3.0.
 *
 *******************************************************************************/
-#ifndef _SERIAL_PORTS_H
-#define _SERIAL_PORTS_H
+#ifndef _serial_ports_h
+#define _serial_ports_h
+
+#include <stdio.h>
 
 // comment out the next line to disable serial port one 
 // receive functionality

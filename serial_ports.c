@@ -13,36 +13,7 @@
 *				interrupt-driven serial port driver that can be used with
 *				the on-board serial ports.
 *
-*				By default, serial port one will operate at 115200 baud,
-*				which is compatible with InnovationFIRST's terminal program
-*				and serial port two will operate at 9600 baud.
-*
-*               Usage notes:
-*
-*				  A #include statement for the serial_ports.h header file
-*				  must be included at the beginning of each source file
-*				  that uses the serial ports. The statement should look
-*				  like this: #include "serial_ports.h".
-*
-*				  If you intend to use the C18 output stream functions,
-*				  A #include statement for the stdio.h header file must be 
-*				  included at the beginning of each source file that calls
-*				  any of these functions. The statement should look like 
-*				  this: #include <stdio.h>.
-*
-*				  This serial port driver can send output stream data to
-*				  either of the serial ports by setting the value of the 
-*				  global variable stdout_serial_port before calling output
-*				  stream functions like	printf(). Setting the value	to 
-*				  "SERIAL_PORT_ONE" will send the output to serial port 
-*				  one. Likewise, setting the value to "SERIAL_PORT_TWO"
-*				  will send the output to serial port two. Setting the 
-*				  value to "NUL" will send the output to the null device,
-*				  meaning that the output is sent nowhere. These values 
-*				  are #define'd in serial_ports.h.
-*
-*				  To support terminal emulation software, \r\n should be
-*				  used instead of just \n in the printf() format string.
+*				This version is compatible with Microchip C18 3.0+ only.
 *
 *				You are free to use this source code for any non-commercial
 *				use. Please do not make copies of this source code, modified
@@ -69,12 +40,10 @@
 *	01-Jan-2008  0.5  RKW - Modified code to accept a baud rate when calling
 *	                  the Init_Serial_Port_One() and Init_Serial_Port_Two()
 *	                  functions.
-*	01-Jan-2008  0.5  RKW - Modified ISRs to use new the new #pragma tmpdata
-*	                  functionality found in C18 3.0.
 *
 *******************************************************************************/
-#include <p18f8722.h>
-#include <stdio.h>
+
+#include "ifi_frc.h"
 #include "serial_ports.h"
 
 // by default stdout stream output is sent to the null device, 

@@ -25,7 +25,6 @@
 *	31-Dec-2007  0.3  RKW - Added calls to Autonomous_Init() and Teleop_Init().
 *
 *******************************************************************************/
-
 #ifndef _ifi_frc_h
 #define _ifi_frc_h
 
@@ -37,16 +36,19 @@
 
 // Remove the comment slashes from one or more of the following lines to
 // enable the respective external interrupt(s) and/or timer(s). By doing
-// so, you only enable the code within ifi_frc to become part of your
+// so, you only enable the code within ifi_frc.c to become part of your
 // software build.
-// #define ENABLE_INT_1			// if enabled, used by encoder 1
-// #define ENABLE_INT_2			// if enabled, used by encoder 2
-// #define ENABLE_INT_3_6		// if enabled, used by encoders 3-6
+// #define ENABLE_INT_1			// enable if using encoder channel 1
+// #define ENABLE_INT_2			// enable if using encoder channel 2
+// #define ENABLE_INT_3			// enable if using encoder channel 3
+// #define ENABLE_INT_4			// enable if using encoder channel 4
+// #define ENABLE_INT_5			// enable if using encoder channel 5
+// #define ENABLE_INT_6			// enable if using encoder channel 6
 // #define ENABLE_TIMER_0		// unused
 // #define ENABLE_TIMER_1		// unused
 // #define ENABLE_TIMER_2		// unused
-// #define ENABLE_TIMER_3	 	// used the PWM software (leave disabled if using PWM code)
-// #define ENABLE_TIMER_4 		// if enabled, used by the ADC software
+// #define ENABLE_TIMER_3	 	// leave disabled if using PWM code
+// #define ENABLE_TIMER_4 		// enable if using the ADC or gyro
 
 #define _DEBUG
 
@@ -63,6 +65,32 @@
 #define DEBUG(x) printf x
 #else
 #define DEBUG(x)
+#endif
+
+//
+// If you modify stuff below this line, you'll break the software.
+//
+
+// #define ENABLE_INT_3_6 if interrupt 3, 4, 5 or 6 is enabled
+#ifdef ENABLE_INT_3
+#ifndef ENABLE_INT_3_6
+#define ENABLE_INT_3_6
+#endif
+#endif
+#ifdef ENABLE_INT_4
+#ifndef ENABLE_INT_3_6
+#define ENABLE_INT_3_6
+#endif
+#endif
+#ifdef ENABLE_INT_5
+#ifndef ENABLE_INT_3_6
+#define ENABLE_INT_3_6
+#endif
+#endif
+#ifdef ENABLE_INT_6
+#ifndef ENABLE_INT_3_6
+#define ENABLE_INT_3_6
+#endif
 #endif
 
 #define	DATA_SIZE			30
@@ -99,10 +127,10 @@
 #define p1_sw_top		rxdata.oi_swA_byte.bitselect.bit1 // Joystick Top Button
 #define p1_sw_aux1		rxdata.oi_swA_byte.bitselect.bit2 // Aux input
 #define p1_sw_aux2		rxdata.oi_swA_byte.bitselect.bit3 // Aux input
-#define fire		rxdata.oi_swA_byte.bitselect.bit4 // fire button
-#define comp_sw		rxdata.oi_swA_byte.bitselect.bit5 //Compressor switch
-#define light_sw		rxdata.oi_swA_byte.bitselect.bit6 // light switch
-#define gat_sw		rxdata.oi_swA_byte.bitselect.bit7 // gatling disable switch
+#define p3_sw_trig		rxdata.oi_swA_byte.bitselect.bit4 // Joystick Trigger Button
+#define p3_sw_top		rxdata.oi_swA_byte.bitselect.bit5 // Joystick Top Button
+#define p3_sw_aux1		rxdata.oi_swA_byte.bitselect.bit6 // Aux input
+#define p3_sw_aux2		rxdata.oi_swA_byte.bitselect.bit7 // Aux input
 #define p2_sw_trig		rxdata.oi_swB_byte.bitselect.bit0 // Joystick Trigger Button
 #define p2_sw_top		rxdata.oi_swB_byte.bitselect.bit1 // Joystick Top Button
 #define p2_sw_aux1		rxdata.oi_swB_byte.bitselect.bit2 // Aux input
@@ -135,8 +163,8 @@
 // aliases for the robot controller digital I/O pins when configured as inputs
 #define rc_dig_in01		PORTBbits.RB2	// external interrupt RB2/INT2
 #define rc_dig_in02		PORTBbits.RB3	// external interrupt RB3/INT3
-#define rc_dig_in03  	PORTBbits.RB4	// external interrupt-on-change RB4
-#define rc_dig_in04 	PORTBbits.RB5	// external interrupt-on-change RB5
+#define rc_dig_in03		PORTBbits.RB4	// external interrupt-on-change RB4
+#define rc_dig_in04		PORTBbits.RB5	// external interrupt-on-change RB5
 #define rc_dig_in05		PORTBbits.RB6	// external interrupt-on-change RB6
 #define rc_dig_in06		PORTBbits.RB7	// external interrupt-on-change RB7
 #define rc_dig_in07		PORTHbits.RH0

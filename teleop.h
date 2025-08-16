@@ -27,7 +27,6 @@
 *	31-Dec-2007  0.1  RKW Original
 *
 *******************************************************************************/
-
 #ifndef _teleop_h
 #define _teleop_h
 
@@ -36,15 +35,7 @@ void Initialization(void);
 void Teleop_Init(void);
 void Teleop(void);
 void Teleop_Spin(void);
-void Autonomous_Init(void);
-void Autonomous(void);
-void Autonomous_Spin(void);
-void Disabled(void);
-void Disabled_Spin(void);
-void button_map(void);
-void lift(void);
-void mechanum(void);
-void Update_OI_LEDs(void);
-void tank(void);
+void Mechanum(void);
+void Lift(void);
 
 #endif

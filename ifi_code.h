@@ -6,7 +6,6 @@
 *  It contains some aliases and function prototypes used in that file.
 *
 *******************************************************************************/
-
 #ifndef _ifi_code_h
 #define _ifi_code_h
 
@@ -20,9 +19,6 @@ void Default_Routine(void);
 void Update_OI_LEDs(void);
 void Limit_Switch_Max(unsigned char, unsigned char*);
 void Limit_Switch_Min(unsigned char, unsigned char*);
-void mechanum();
-void Update_OI_LEDs();
-static int glow_state;
 unsigned char Limit_Mix (int);
 
 #endif

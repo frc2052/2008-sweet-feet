@@ -28,7 +28,6 @@
 *
 *******************************************************************************/
 
-#include <stdio.h>
 #include "ifi_frc.h"
 #include "pwm.h"
 #include "timers.h"
@@ -58,18 +57,7 @@
 *******************************************************************************/
 void Autonomous_Init(void)
 {
-Pwm1_green = 1;
-Pwm1_red = 0;
-Relay1_green = 0;
-Relay1_red = 0;
-Relay2_green = 0;
-Relay2_red = 0;
-Switch3_LED = 1;
-Switch2_LED = 0;
-Switch1_LED = 0;
-relay2_fwd = 1;
-relay2_rev = 0;
-printf("Robot autonomously compressing air. You cannot stop it. \r");
+
 }
 
 /*******************************************************************************
@@ -95,7 +83,42 @@ printf("Robot autonomously compressing air. You cannot stop it. \r");
 *******************************************************************************/
 void Autonomous(void)
 {
-
+printf("autonomous works!! huzzah \r \n");
+printf("In01: %d, In02: %d, In03: %d, In04: %d", rc_dig_in01, rc_dig_in02, rc_dig_in03, rc_dig_in04);
+if ((rc_dig_in01 + rc_dig_in02 + rc_dig_in03 + rc_dig_in04) < 3)
+{
+rc_dig_in01 = rc_dig_in02 = rc_dig_in03 = rc_dig_in04 = 0;
+}
+		if (rc_dig_in01 = 0) {		
+		pwm01=255;
+		pwm02=0;
+		pwm03=255;
+		pwm04=0;
+		}
+		else if (rc_dig_in02 = 0) {
+		pwm01=0;
+		pwm02=255;
+		pwm03=0;
+		pwm04=255;
+		}
+		else if (rc_dig_in03 = 0) {
+		pwm01=255;
+		pwm02=0;
+		pwm03=0;
+		pwm04=255;
+		}
+		else if (rc_dig_in04 = 0) {
+		pwm01=0;
+		pwm02=255;
+		pwm03=255;
+		pwm04=0;
+		}
+		else {
+		pwm01=255;
+		pwm02=0;
+		pwm03=255;
+		pwm04=0;
+		}
 }
 
 /*******************************************************************************

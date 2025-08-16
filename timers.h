@@ -1,6 +1,6 @@
 /*******************************************************************************
 *
-*	TITLE:		timers.h 
+*	TITLE:		timers.c 
 *
 *	VERSION:	0.2 (Beta)                           
 *
@@ -11,6 +11,8 @@
 *
 *	COMMENTS:	This file contains template timer initialization & interrupt
 *				handling code for the IFI FRC robot controller.
+*
+*				This version is compatible with Microchip C18 3.0+ only.
 *
 *               This file best viewed with tabs set to four.
 *
@@ -32,7 +34,6 @@
 *	                  modules of the new robot controller code.
 *
 *******************************************************************************/
-
 #ifndef _timers_h
 #define _timers_h
 
@@ -47,6 +48,9 @@
 // #define ENABLE_TIMER_3_ISR // used by the PWM software
 // #define ENABLE_TIMER_4_ISR // used by the ADC software
 
+//
+// If you modify stuff below this line, you'll break the software.
+//
 
 // function prototypes
 void Initialize_Timer_0(void);	// initializes the timer 0 hardware

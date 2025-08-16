@@ -1,5 +1,5 @@
 MPLINK 4.1, Linker
-Linker Map File - Created Mon Jan 12 15:55:29 2009
+Linker Map File - Created Fri Feb 08 15:29:08 2008
 
                                  Section Info
                   Section       Type    Address   Location Size(Bytes)
@@ -11,34 +11,34 @@ Linker Map File - Created Mon Jan 12 15:55:29 2009
      Interrupt_Vector_Low       code   0x000818    program   0x000006
                    .cinit    romdata   0x00081e    program   0x000026
          .code_vfprintf.o       code   0x000844    program   0x000c22
-  .code_ifi_frc_library.o       code   0x001466    program   0x0006d4
-           .code_teleop.o       code   0x001b3a    program   0x0003fa
-     .code_serial_ports.o       code   0x001f34    program   0x0003bc
-         .code_ifi_code.o       code   0x0022f0    program   0x000384
-                     PROG       code   0x002674    program   0x000356
-          .code_ifi_frc.o       code   0x0029ca    program   0x000228
-              .code_pwm.o       code   0x002bf2    program   0x0001b4
-               _cinit_scn       code   0x002da6    program   0x0000e4
-             .stringtable    romdata   0x002e8a    program   0x000098
-           .code_printf.o       code   0x002f22    program   0x000098
-             .code_putc.o       code   0x002fba    program   0x000084
-          .code_fxm3232.o       code   0x00303e    program   0x000070
-          .code_adcopen.o       code   0x0030ae    program   0x000068
-                   STRING       code   0x003116    program   0x000066
-         .code_fxd3232u.o       code   0x00317c    program   0x000048
-          .code_adcread.o       code   0x0031c4    program   0x00003e
-.romdata_ifi_frc_library.o    romdata   0x003202    program   0x00003a
-       .code_autonomous.o       code   0x00323c    program   0x000034
-         .code_disabled.o       code   0x003270    program   0x00002c
-             _startup_scn       code   0x00329c    program   0x000024
-                    CTYPE       code   0x0032c0    program   0x000024
-                    STDIO       code   0x0032e4    program   0x00001c
-              D10TCYXCODE       code   0x003300    program   0x000016
-      .romdata_vfprintf.o    romdata   0x003316    program   0x000011
-         .code_adcclose.o       code   0x003328    program   0x000006
-          .code_adcconv.o       code   0x00332e    program   0x000004
-  .idata_serial_ports.o_i    romdata   0x003332    program   0x000019
-       .idata_ifi_frc.o_i    romdata   0x00334b    program   0x000004
+           .code_teleop.o       code   0x001466    program   0x0007e0
+  .code_ifi_frc_library.o       code   0x001c46    program   0x0006d4
+         .code_ifi_code.o       code   0x00231a    program   0x0005fc
+                     PROG       code   0x002916    program   0x0003be
+     .code_serial_ports.o       code   0x002cd4    program   0x0003bc
+          .code_ifi_frc.o       code   0x003090    program   0x000228
+              .code_pwm.o       code   0x0032b8    program   0x000164
+             .stringtable    romdata   0x00341c    program   0x000123
+       .code_autonomous.o       code   0x003540    program   0x0000f4
+               _cinit_scn       code   0x003634    program   0x0000e4
+           .code_printf.o       code   0x003718    program   0x000098
+             .code_putc.o       code   0x0037b0    program   0x000084
+          .code_fxm3232.o       code   0x003834    program   0x000070
+          .code_adcopen.o       code   0x0038a4    program   0x000068
+                   STRING       code   0x00390c    program   0x000066
+         .code_fxd3232u.o       code   0x003972    program   0x000048
+          .code_adcread.o       code   0x0039ba    program   0x00003e
+.romdata_ifi_frc_library.o    romdata   0x0039f8    program   0x00003a
+             _startup_scn       code   0x003a32    program   0x000024
+                    CTYPE       code   0x003a56    program   0x000024
+                    STDIO       code   0x003a7a    program   0x00001c
+         .code_disabled.o       code   0x003a96    program   0x00001c
+              D10TCYXCODE       code   0x003ab2    program   0x000016
+      .romdata_vfprintf.o    romdata   0x003ac8    program   0x000011
+         .code_adcclose.o       code   0x003ada    program   0x000006
+          .code_adcconv.o       code   0x003ae0    program   0x000004
+  .idata_serial_ports.o_i    romdata   0x003ae4    program   0x000019
+       .idata_ifi_frc.o_i    romdata   0x003afd    program   0x000004
 .config_300001_ifi_frc_library.o    romdata   0x300001    program   0x000001
 .config_300002_ifi_frc_library.o    romdata   0x300002    program   0x000001
 .config_300003_ifi_frc_library.o    romdata   0x300003    program   0x000001
@@ -52,17 +52,15 @@ Linker Map File - Created Mon Jan 12 15:55:29 2009
 .config_30000c_ifi_frc_library.o    romdata   0x30000c    program   0x000001
 .config_30000d_ifi_frc_library.o    romdata   0x30000d    program   0x000001
                 MATH_DATA      udata   0x000000       data   0x000014
-                 .tmpdata      udata   0x000014       data   0x00000c
+                 .tmpdata      udata   0x000014       data   0x000010
     .udata_serial_ports.o      udata   0x000060       data   0x000080
     .idata_serial_ports.o      idata   0x0000e0       data   0x000019
-        .udata_ifi_code.o      udata   0x0000f9       data   0x000004
-          .udata_teleop.o      udata   0x0000fd       data   0x000002
+          .udata_teleop.o      udata   0x0000f9       data   0x000004
+        .udata_ifi_code.o      udata   0x0000fd       data   0x000002
  .udata_ifi_frc_library.o      udata   0x000100       data   0x0000cd
          .udata_ifi_frc.o      udata   0x0001cd       data   0x00000a
          .idata_ifi_frc.o      idata   0x0001d7       data   0x000004
-        .udata_disabled.o      udata   0x0001db       data   0x000002
-      .udata_autonomous.o      udata   0x0001dd       data   0x000002
-          .idata_stdout.o      idata   0x0001df       data   0x000002
+          .idata_stdout.o      idata   0x0001db       data   0x000002
                    .stack      udata   0x000e00       data   0x000100
             SFR_UNBANKED0      udata   0x000f62       data   0x00009e
 
@@ -71,98 +69,107 @@ Linker Map File - Created Mon Jan 12 15:55:29 2009
                               Program Memory Usage 
                                Start         End      
                            ---------   ---------      
-                            0x000800    0x003326      
-                            0x003328    0x00334e      
+                            0x000800    0x00353e      
+                            0x003540    0x003ad8      
+                            0x003ada    0x003b00      
                             0x300001    0x300006      
                             0x300008    0x30000d      
-            11098 out of 132120 program addresses used, program memory utilization is 8%
+            13067 out of 132120 program addresses used, program memory utilization is 9%
 
 
 
                               Symbols - Sorted by Name
                      Name    Address   Location    Storage File                     
                 ---------  ---------  ---------  --------- ---------                
-               Autonomous   0x00326c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-          Autonomous_Init   0x00323c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-          Autonomous_Spin   0x00326e    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
+               Autonomous   0x003542    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+          Autonomous_Init   0x003540    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+          Autonomous_Spin   0x003632    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
                   BusyADC   0x00080e    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcbusy.c
-       Clear_SPIdata_flag   0x001682    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                 CloseADC   0x003328    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcclose.c
-      Configuration_Check   0x00168c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-               ConvertADC   0x00332e    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcconv.c
-                    D10_1   0x003310    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                     D10x   0x003308    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-          Default_Routine   0x00237e    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-              Delay10TCYx   0x003300    program     extern C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                 Disabled   0x003272    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-            Disabled_Init   0x003270    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-            Disabled_Spin   0x00329a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-                 FLO0832S   0x002678    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                 FLO0832U   0x002674    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                    FPD32   0x002696    program     extern C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                    FPM32   0x00273c    program     extern C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                 FXD3232U   0x00317c    program     extern C:\MCC18\src\TRADIT~1\math\fxd3232u.c
-                 FXM1616S   0x002816    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
-                  FXM3232   0x00303e    program     extern C:\MCC18\src\TRADIT~1\math\fxm3232.c
-         Get_Analog_Value   0x0022f0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                  Getdata   0x001556    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-       IFI_Initialization   0x001466    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                  INT3208   0x002870    program     extern C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-     Init_Serial_Port_One   0x001f34    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-     Init_Serial_Port_Two   0x001fda    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-           Initialization   0x001b3a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-           Initialize_PWM   0x002bf2    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
-     Initialize_Registers   0x0014e0    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-   Interrupt_Handler_High   0x001a66    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-    Interrupt_Handler_Low   0x002b28    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+       Clear_SPIdata_flag   0x001e62    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                 CloseADC   0x003ada    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcclose.c
+      Configuration_Check   0x001e6c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+               ConvertADC   0x003ae0    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcconv.c
+                    D10_1   0x003ac2    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                     D10x   0x003aba    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                   D3232S   0x002ae8    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                D3232SNEG   0x002af6    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                 D3232SOK   0x002af2    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                  D3232SX   0x002b16    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                  DA3232S   0x002ad2    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+          Default_Routine   0x0023a8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+              Delay10TCYx   0x003ab2    program     extern C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                 Disabled   0x003a98    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+            Disabled_Init   0x003a96    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+            Disabled_Spin   0x003ab0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+                 FLO0832S   0x00291a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                 FLO0832U   0x002916    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                    FPD32   0x002938    program     extern C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                    FPM32   0x0029de    program     extern C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                 FXD3232S   0x002ab8    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                 FXD3232U   0x003972    program     extern C:\MCC18\src\TRADIT~1\math\fxd3232u.c
+                 FXM1616S   0x002c7a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
+                  FXM3232   0x003834    program     extern C:\MCC18\src\TRADIT~1\math\fxm3232.c
+         Get_Analog_Value   0x00231a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                  Getdata   0x001d36    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+       IFI_Initialization   0x001c46    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                  INT3208   0x002b20    program     extern C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+     Init_Serial_Port_One   0x002cd4    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+     Init_Serial_Port_Two   0x002d7a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+           Initialization   0x001752    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+           Initialize_PWM   0x0032b8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
+     Initialize_Registers   0x001cc0    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+   Interrupt_Handler_High   0x002246    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+    Interrupt_Handler_Low   0x0031ee    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
     Interrupt_Vector_High   0x000808    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-     Interrupt_Vector_Low   0x000818    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                Limit_Mix   0x0025f6    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-         Limit_Switch_Max   0x002582    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-         Limit_Switch_Min   0x0025ba    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                  OpenADC   0x0030ae    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcopen.c
-                      PWM   0x002c0a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
-                  Putdata   0x0015c8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                  ReadADC   0x0031c4    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
-     Read_Serial_Port_One   0x0020c0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-     Read_Serial_Port_Two   0x00210c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-            Reset_Outputs   0x002e44    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                 Rx_1_ISR   0x0021dc    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Rx_2_ISR   0x00221a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-Serial_Port_One_Byte_Count   0x002080    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               TSIGN1616A   0x002862    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
-                   Teleop   0x001b9c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-              Teleop_Init   0x001b9a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-              Teleop_Spin   0x001bae    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                 Tx_1_ISR   0x002258    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Tx_2_ISR   0x002288    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-           Update_OI_LEDs   0x001e4a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-       User_Proc_Is_Ready   0x00154c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-    Write_Serial_Port_One   0x002158    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Write_Serial_Port_Two   0x00219a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                   _2jEnd   0x003166    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-        _D10TCYXCODE_000A   0x00330a    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-        _D10TCYXCODE_000C   0x00330c    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-        _D10TCYXCODE_000E   0x00330e    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                 __FpExit   0x0028ca    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-                 __FpPack   0x0028f6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-            __FpReturnNaN   0x0028be    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-         __FpReturnNegInf   0x0028d0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnNegZero   0x0028e8    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-         __FpReturnPosInf   0x0028d6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnPosZero   0x0028f0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnSignInf   0x0028cc    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-       __FpReturnSignZero   0x0028e4    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-              __FpReturnW   0x00294e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-              __FpUnPackA   0x00296e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-              __FpUnPackB   0x00299e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-       ___return_lbl00000   0x0030ac    program     static                          
-       ___return_lbl00000   0x0031c2    program     static                          
+     Interrupt_Vector_Low   0x000818    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                     Lift   0x001c3a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                Limit_Mix   0x002898    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+         Limit_Switch_Max   0x002824    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+         Limit_Switch_Min   0x00285c    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                 Mechanum   0x0017e6    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  OpenADC   0x0038a4    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcopen.c
+                      PWM   0x0032d0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
+                  Putdata   0x001da8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                  ReadADC   0x0039ba    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
+     Read_Serial_Port_One   0x002e60    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+     Read_Serial_Port_Two   0x002eac    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+            Reset_Outputs   0x0036d2    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                 Rx_1_ISR   0x002f7c    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Rx_2_ISR   0x002fba    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+Serial_Port_One_Byte_Count   0x002e20    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+Serial_Port_Two_Byte_Count   0x002e40    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               TSIGN1616A   0x002cc6    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
+                   Teleop   0x0017b4    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+              Teleop_Init   0x0017b2    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+              Teleop_Spin   0x001c44    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                 Tx_1_ISR   0x002ff8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Tx_2_ISR   0x003028    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+           Update_OI_LEDs   0x00266a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+       User_Proc_Is_Ready   0x001d2c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+    Write_Serial_Port_One   0x002ef8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Write_Serial_Port_Two   0x002f3a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                   _2jEnd   0x00395c    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+        _D10TCYXCODE_000A   0x003abc    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+        _D10TCYXCODE_000C   0x003abe    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+        _D10TCYXCODE_000E   0x003ac0    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                 __FpExit   0x002b7a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+                 __FpPack   0x002ba6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+            __FpReturnNaN   0x002b6e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+         __FpReturnNegInf   0x002b80    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnNegZero   0x002b98    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+         __FpReturnPosInf   0x002b86    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnPosZero   0x002ba0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnSignInf   0x002b7c    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+       __FpReturnSignZero   0x002b94    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+              __FpReturnW   0x002bfe    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+              __FpUnPackA   0x002c1e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+              __FpUnPackB   0x002c4e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+       ___return_lbl00000   0x0038a2    program     static                          
+       ___return_lbl00000   0x0039b8    program     static                          
        ___return_lbl00016   0x00081c    program     static                          
        ___return_lbl00029   0x000804    program     static                          
-       ___return_lbl00030   0x0032be    program     static                          
-       ___return_lbl00031   0x002e42    program     static                          
+       ___return_lbl00030   0x003a54    program     static                          
+       ___return_lbl00031   0x0036d0    program     static                          
        ___return_lbl00058   0x00080c    program     static                          
                __config_0   0x300001    program     static C:\2008 FRC\frc_library\ifi_frc_library.c
                __config_1   0x300002    program     static C:\2008 FRC\frc_library\ifi_frc_library.c
@@ -223,81 +230,84 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    __pa_7   0x0011f2    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                    __pa_8   0x0011fe    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                    __pa_9   0x001220    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-               __string_0   0x002e8a    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-               __string_0   0x002ec4    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-               __string_0   0x002efd    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
+               __string_0   0x003443    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+               __string_0   0x003461    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+               __string_0   0x00351a    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+               __string_1   0x00341c    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+               __string_1   0x0034e0    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+               __string_2   0x0034a3    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
               __tmplbl_42   0x00131a    program     static                          
               __tmplbl_43   0x001162    program     static                          
               __tmplbl_44   0x001148    program     static                          
               __tmplbl_85   0x00089a    program     static                          
-                _do_cinit   0x002da6    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                   _entry   0x000800    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                   _false   0x0031be    program     static                          
-                 _startup   0x00329c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-              _usart_putc   0x0032e4    program     extern C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
-               _user_putc   0x0022b8    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               button_map   0x001e16    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-               clear_loop   0x0032ae    program     static                          
-                copy_loop   0x002e18    program     static                          
-            copy_one_byte   0x002e1e    program     static                          
-                copyright   0x003202    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                     done   0x002e42    program     static                          
-             done_copying   0x002e2c    program     static                          
-                get_entry   0x002dc8    program     static                          
-                  isdigit   0x0032c0    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-                 jANotInf   0x00275a    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                 jANotInf   0x0026b4    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                jANotZero   0x0026c8    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-              jBothFinite   0x002768    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-             jBothNotZero   0x002774    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                     jEnd   0x003130    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                     jEnd   0x003168    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                    jExit   0x0028bc    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                jHaveZero   0x002770    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                jI2F08Beg   0x002682    program     static C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                    jLoop   0x003150    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                    jLoop   0x003126    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                    jLoop   0x0026f0    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                    jLoop   0x0028a4    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                jLoopExit   0x0028b2    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                   jMatch   0x0032e0    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-                     jMax   0x002880    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jMaxNeg   0x00288a    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jMaxPos   0x002884    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                    jNext   0x002716    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                jNoAdjust   0x002714    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                 jNoMatch   0x0032e2    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-                  jNotInf   0x002894    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jPkLoop   0x002904    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-             jPkRoundDone   0x00294e    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-               jPkRoundIt   0x002936    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-             jPkShiftDone   0x002920    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-           jReturnPosInf0   0x0028da    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-              jSignedZero   0x0026be    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                  jUnpkA1   0x002978    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkA2   0x002990    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkANZ   0x002986    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkB1   0x0029a8    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkB2   0x0029c0    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkBNZ   0x0029b6    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkNaN   0x00299a    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                    jZero   0x002890    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-               jZero1and2   0x0028de    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-                     lift   0x001e44    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                     loop   0x00318a    program     static                          
-                     loop   0x0032f4    program     static C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
-                     loop   0x0032b8    program     static                          
-                     main   0x0029ca    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                 mechanum   0x001bb0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                   printf   0x002f22    program     extern C:\MCC18\src\TRADIT~1\stdclib\printf.c
-                     putc   0x002fba    program     extern C:\MCC18\src\TRADIT~1\stdclib\putc.c
-                 s_digits   0x003316    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
+                _do_cinit   0x003634    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                   _entry   0x000800    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                   _false   0x0039b4    program     static                          
+                 _startup   0x003a32    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+              _usart_putc   0x003a7a    program     extern C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
+               _user_putc   0x003058    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               clear_loop   0x003a44    program     static                          
+                copy_loop   0x0036a6    program     static                          
+            copy_one_byte   0x0036ac    program     static                          
+                copyright   0x0039f8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                   curvey   0x0015e0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                     done   0x0036d0    program     static                          
+             done_copying   0x0036ba    program     static                          
+                get_entry   0x003656    program     static                          
+                   intABS   0x0014d6    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                   intMax   0x001466    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  isdigit   0x003a56    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+                 jANotInf   0x0029fc    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                 jANotInf   0x002956    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                jANotZero   0x00296a    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+              jBothFinite   0x002a0a    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+             jBothNotZero   0x002a16    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                     jEnd   0x003926    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                     jEnd   0x00395e    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                    jExit   0x002b6c    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                jHaveZero   0x002a12    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                jI2F08Beg   0x002924    program     static C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                    jLoop   0x002992    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                    jLoop   0x002b54    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                    jLoop   0x00391c    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                    jLoop   0x003946    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                jLoopExit   0x002b62    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                   jMatch   0x003a76    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+                     jMax   0x002b30    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jMaxNeg   0x002b3a    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jMaxPos   0x002b34    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                    jNext   0x0029b8    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                jNoAdjust   0x0029b6    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                 jNoMatch   0x003a78    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+                  jNotInf   0x002b44    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jPkLoop   0x002bb4    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+             jPkRoundDone   0x002bfe    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+               jPkRoundIt   0x002be6    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+             jPkShiftDone   0x002bd0    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+           jReturnPosInf0   0x002b8a    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+              jSignedZero   0x002960    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                  jUnpkA1   0x002c28    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkA2   0x002c40    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkANZ   0x002c36    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkB1   0x002c58    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkB2   0x002c70    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkBNZ   0x002c66    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkNaN   0x002c4a    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                    jZero   0x002b40    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+               jZero1and2   0x002b8e    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+            joysticklimit   0x001530    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                     loop   0x003a4e    program     static                          
+                     loop   0x003980    program     static                          
+                     loop   0x003a8a    program     static C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
+                     main   0x003090    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                   printf   0x003718    program     extern C:\MCC18\src\TRADIT~1\stdclib\printf.c
+                     putc   0x0037b0    program     extern C:\MCC18\src\TRADIT~1\stdclib\putc.c
+                 s_digits   0x003ac8    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
             s_put_n_chars   0x000844    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-                   strlen   0x003116    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                strlenpgm   0x003132    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                     tank   0x001d52    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
+                   strlen   0x00390c    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                strlenpgm   0x003928    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
                  vfprintf   0x000870    program     extern C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-                zero_test   0x002dc0    program     static                          
+                zero_test   0x00364e    program     static                          
                    ADCON0   0x000fc2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                ADCON0bits   0x000fc2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    ADCON1   0x000fc1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -437,7 +447,7 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                OSCCONbits   0x000fd3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   OSCTUNE   0x000f9b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               OSCTUNEbits   0x000f9b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               Old_Port_B   0x0001d7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+               Old_Port_B   0x0001d7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
                        PC   0x000ff9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                       PCL   0x000ff9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    PCLATH   0x000ffa       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -502,22 +512,22 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    RCSTA2   0x000f6b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                RCSTA2bits   0x000f6b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 RCSTAbits   0x000fab       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-      RX_1_Framing_Errors   0x0000e7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_1_Overrun_Errors   0x0000e6       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_2_Framing_Errors   0x0000f3       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_2_Overrun_Errors   0x0000f2       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Rx_1_Queue   0x000060       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_1_Queue_Byte_Count   0x0000e5       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Rx_1_Queue_Empty   0x0000e2       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Rx_1_Queue_Full   0x0000e1       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_1_Queue_Read_Index   0x0000e3       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Rx_1_Queue_Write_Index   0x0000e4       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Rx_2_Queue   0x0000a0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_2_Queue_Byte_Count   0x0000f1       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Rx_2_Queue_Empty   0x0000ee       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Rx_2_Queue_Full   0x0000ed       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_2_Queue_Read_Index   0x0000ef       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Rx_2_Queue_Write_Index   0x0000f0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
+      RX_1_Framing_Errors   0x0000e7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_1_Overrun_Errors   0x0000e6       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_2_Framing_Errors   0x0000f3       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_2_Overrun_Errors   0x0000f2       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Rx_1_Queue   0x000060       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_1_Queue_Byte_Count   0x0000e5       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Rx_1_Queue_Empty   0x0000e2       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Rx_1_Queue_Full   0x0000e1       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_1_Queue_Read_Index   0x0000e3       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Rx_1_Queue_Write_Index   0x0000e4       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Rx_2_Queue   0x0000a0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_2_Queue_Byte_Count   0x0000f1       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Rx_2_Queue_Empty   0x0000ee       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Rx_2_Queue_Full   0x0000ed       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_2_Queue_Read_Index   0x0000ef       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Rx_2_Queue_Write_Index   0x0000f0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
                      SIGN   0x000000       data     extern C:\MCC18\SRC\TRADIT~1\MATH\cmath18.asm
                     SPBRG   0x000faf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    SPBRG1   0x000faf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -611,18 +621,18 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    TXSTA2   0x000f6c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                TXSTA2bits   0x000f6c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 TXSTAbits   0x000fac       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               Tx_1_Queue   0x000080       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_1_Queue_Byte_Count   0x0000ec       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Tx_1_Queue_Empty   0x0000e9       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Tx_1_Queue_Full   0x0000e8       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_1_Queue_Read_Index   0x0000ea       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Tx_1_Queue_Write_Index   0x0000eb       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Tx_2_Queue   0x0000c0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_2_Queue_Byte_Count   0x0000f8       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Tx_2_Queue_Empty   0x0000f5       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Tx_2_Queue_Full   0x0000f4       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_2_Queue_Read_Index   0x0000f6       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Tx_2_Queue_Write_Index   0x0000f7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
+               Tx_1_Queue   0x000080       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_1_Queue_Byte_Count   0x0000ec       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Tx_1_Queue_Empty   0x0000e9       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Tx_1_Queue_Full   0x0000e8       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_1_Queue_Read_Index   0x0000ea       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Tx_1_Queue_Write_Index   0x0000eb       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Tx_2_Queue   0x0000c0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_2_Queue_Byte_Count   0x0000f8       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Tx_2_Queue_Empty   0x0000f5       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Tx_2_Queue_Full   0x0000f4       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_2_Queue_Read_Index   0x0000f6       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Tx_2_Queue_Write_Index   0x0000f7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
                    WDTCON   0x000fd1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                WDTCONbits   0x000fd1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      WREG   0x000fe8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -651,32 +661,33 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  __TEMPB1   0x000012       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
                  __TEMPB2   0x000011       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
                  __TEMPB3   0x000010       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
-                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\printf.c
                   __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
+                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\printf.c
                   __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\putc.c
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
                   __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
-     autonomous_init_flag   0x0001d9       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+     autonomous_init_flag   0x0001d9       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
                     count   0x00018a       data     static C:\2008 FRC\frc_library\ifi_frc_library.c
-                curr_byte   0x0001d0       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               curr_entry   0x0001d2       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                 data_ptr   0x0001d4       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-       disabled_init_flag   0x0001d8       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               glow_state   0x0001dd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-               glow_state   0x0001db       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-               glow_state   0x0000fd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-               glow_state   0x0000f9       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-            limited_value   0x0000fb       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                     prom   0x0001cd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+                curr_byte   0x0001d0       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+               curr_entry   0x0001d2       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                 data_ptr   0x0001d4       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+       disabled_init_flag   0x0001d8       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+            limited_value   0x0000fd       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                     prom   0x0001cd       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                  pwm01_1   0x0000f9       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm02_1   0x0000fa       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm03_1   0x0000fb       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm04_1   0x0000fc       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
                     rxPtr   0x000182       data     static C:\2008 FRC\frc_library\ifi_frc_library.c
                    rxdata   0x0001ac       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
                 rxferbufr   0x000188       data     static C:\2008 FRC\frc_library\ifi_frc_library.c
                statusflag   0x0001cc       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                   stdout   0x0001df       data     extern C:\MCC18\src\TRADIT~1\stdclib\stdout.c
-       stdout_serial_port   0x0000e0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         teleop_init_flag   0x0001da       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+                   stdout   0x0001db       data     extern C:\MCC18\src\TRADIT~1\stdclib\stdout.c
+       stdout_serial_port   0x0000e0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         teleop_init_flag   0x0001da       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
                      temp   0x00018b       data     static C:\2008 FRC\frc_library\ifi_frc_library.c
                     txPtr   0x000184       data     static C:\2008 FRC\frc_library\ifi_frc_library.c
                    txdata   0x00018c       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
@@ -688,12 +699,12 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                               Symbols - Sorted by Address
                      Name    Address   Location    Storage File                     
                 ---------  ---------  ---------  --------- ---------                
-                   _entry   0x000800    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+                   _entry   0x000800    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
        ___return_lbl00029   0x000804    program     static                          
     Interrupt_Vector_High   0x000808    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
        ___return_lbl00058   0x00080c    program     static                          
                   BusyADC   0x00080e    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcbusy.c
-     Interrupt_Vector_Low   0x000818    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
+     Interrupt_Vector_Low   0x000818    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
        ___return_lbl00016   0x00081c    program     static                          
             s_put_n_chars   0x000844    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                  vfprintf   0x000870    program     extern C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
@@ -722,8 +733,8 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                   __pa_19   0x0012ea    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_20   0x0012fa    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_21   0x00130a    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-              __tmplbl_42   0x00131a    program     static                          
                   __pa_22   0x00131a    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
+              __tmplbl_42   0x00131a    program     static                          
                   __pa_23   0x001326    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_24   0x001334    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_25   0x00133c    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
@@ -748,150 +759,161 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                   __pa_44   0x001446    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_45   0x001450    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
                   __pa_46   0x00145c    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-       IFI_Initialization   0x001466    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-     Initialize_Registers   0x0014e0    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-       User_Proc_Is_Ready   0x00154c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                  Getdata   0x001556    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                  Putdata   0x0015c8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-       Clear_SPIdata_flag   0x001682    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-      Configuration_Check   0x00168c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-   Interrupt_Handler_High   0x001a66    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-           Initialization   0x001b3a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-              Teleop_Init   0x001b9a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                   Teleop   0x001b9c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-              Teleop_Spin   0x001bae    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                 mechanum   0x001bb0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                     tank   0x001d52    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-               button_map   0x001e16    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                     lift   0x001e44    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-           Update_OI_LEDs   0x001e4a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-     Init_Serial_Port_One   0x001f34    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-     Init_Serial_Port_Two   0x001fda    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-Serial_Port_One_Byte_Count   0x002080    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-     Read_Serial_Port_One   0x0020c0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-     Read_Serial_Port_Two   0x00210c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Write_Serial_Port_One   0x002158    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Write_Serial_Port_Two   0x00219a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Rx_1_ISR   0x0021dc    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Rx_2_ISR   0x00221a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Tx_1_ISR   0x002258    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-                 Tx_2_ISR   0x002288    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               _user_putc   0x0022b8    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Get_Analog_Value   0x0022f0    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-          Default_Routine   0x00237e    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-         Limit_Switch_Max   0x002582    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-         Limit_Switch_Min   0x0025ba    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                Limit_Mix   0x0025f6    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                 FLO0832U   0x002674    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                 FLO0832S   0x002678    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                jI2F08Beg   0x002682    program     static C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
-                    FPD32   0x002696    program     extern C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                 jANotInf   0x0026b4    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-              jSignedZero   0x0026be    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                jANotZero   0x0026c8    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                    jLoop   0x0026f0    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                jNoAdjust   0x002714    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                    jNext   0x002716    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
-                    FPM32   0x00273c    program     extern C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                 jANotInf   0x00275a    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-              jBothFinite   0x002768    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                jHaveZero   0x002770    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-             jBothNotZero   0x002774    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
-                 FXM1616S   0x002816    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
-               TSIGN1616A   0x002862    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
-                  INT3208   0x002870    program     extern C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                     jMax   0x002880    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jMaxPos   0x002884    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jMaxNeg   0x00288a    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                    jZero   0x002890    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                  jNotInf   0x002894    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                    jLoop   0x0028a4    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                jLoopExit   0x0028b2    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-                    jExit   0x0028bc    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
-            __FpReturnNaN   0x0028be    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-                 __FpExit   0x0028ca    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnSignInf   0x0028cc    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-         __FpReturnNegInf   0x0028d0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-         __FpReturnPosInf   0x0028d6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-           jReturnPosInf0   0x0028da    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-               jZero1and2   0x0028de    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-       __FpReturnSignZero   0x0028e4    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnNegZero   0x0028e8    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-        __FpReturnPosZero   0x0028f0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-                 __FpPack   0x0028f6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-                  jPkLoop   0x002904    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-             jPkShiftDone   0x002920    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-               jPkRoundIt   0x002936    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-             jPkRoundDone   0x00294e    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-              __FpReturnW   0x00294e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
-              __FpUnPackA   0x00296e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkA1   0x002978    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkANZ   0x002986    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkA2   0x002990    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkNaN   0x00299a    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-              __FpUnPackB   0x00299e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkB1   0x0029a8    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                 jUnpkBNZ   0x0029b6    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                  jUnpkB2   0x0029c0    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
-                     main   0x0029ca    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-    Interrupt_Handler_Low   0x002b28    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-           Initialize_PWM   0x002bf2    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
-                      PWM   0x002c0a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
-                _do_cinit   0x002da6    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                zero_test   0x002dc0    program     static                          
-                get_entry   0x002dc8    program     static                          
-                copy_loop   0x002e18    program     static                          
-            copy_one_byte   0x002e1e    program     static                          
-             done_copying   0x002e2c    program     static                          
-                     done   0x002e42    program     static                          
-       ___return_lbl00031   0x002e42    program     static                          
-            Reset_Outputs   0x002e44    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               __string_0   0x002e8a    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-               __string_0   0x002ec4    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-               __string_0   0x002efd    program     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                   printf   0x002f22    program     extern C:\MCC18\src\TRADIT~1\stdclib\printf.c
-                     putc   0x002fba    program     extern C:\MCC18\src\TRADIT~1\stdclib\putc.c
-                  FXM3232   0x00303e    program     extern C:\MCC18\src\TRADIT~1\math\fxm3232.c
-       ___return_lbl00000   0x0030ac    program     static                          
-                  OpenADC   0x0030ae    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcopen.c
-                   strlen   0x003116    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                    jLoop   0x003126    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                     jEnd   0x003130    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
-                strlenpgm   0x003132    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                    jLoop   0x003150    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                   _2jEnd   0x003166    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                     jEnd   0x003168    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
-                 FXD3232U   0x00317c    program     extern C:\MCC18\src\TRADIT~1\math\fxd3232u.c
-                     loop   0x00318a    program     static                          
-                   _false   0x0031be    program     static                          
-       ___return_lbl00000   0x0031c2    program     static                          
-                  ReadADC   0x0031c4    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
-                copyright   0x003202    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-          Autonomous_Init   0x00323c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-               Autonomous   0x00326c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-          Autonomous_Spin   0x00326e    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\autonomous.c
-            Disabled_Init   0x003270    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-                 Disabled   0x003272    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-            Disabled_Spin   0x00329a    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\disabled.c
-                 _startup   0x00329c    program     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               clear_loop   0x0032ae    program     static                          
-                     loop   0x0032b8    program     static                          
-       ___return_lbl00030   0x0032be    program     static                          
-                  isdigit   0x0032c0    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-                   jMatch   0x0032e0    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-                 jNoMatch   0x0032e2    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
-              _usart_putc   0x0032e4    program     extern C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
-                     loop   0x0032f4    program     static C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
-              Delay10TCYx   0x003300    program     extern C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                     D10x   0x003308    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-        _D10TCYXCODE_000A   0x00330a    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-        _D10TCYXCODE_000C   0x00330c    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-        _D10TCYXCODE_000E   0x00330e    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                    D10_1   0x003310    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
-                 s_digits   0x003316    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-                 CloseADC   0x003328    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcclose.c
-               ConvertADC   0x00332e    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcconv.c
+                   intMax   0x001466    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                   intABS   0x0014d6    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+            joysticklimit   0x001530    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                   curvey   0x0015e0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+           Initialization   0x001752    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+              Teleop_Init   0x0017b2    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                   Teleop   0x0017b4    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                 Mechanum   0x0017e6    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                     Lift   0x001c3a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+              Teleop_Spin   0x001c44    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+       IFI_Initialization   0x001c46    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+     Initialize_Registers   0x001cc0    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+       User_Proc_Is_Ready   0x001d2c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                  Getdata   0x001d36    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                  Putdata   0x001da8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+       Clear_SPIdata_flag   0x001e62    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+      Configuration_Check   0x001e6c    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+   Interrupt_Handler_High   0x002246    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+         Get_Analog_Value   0x00231a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+          Default_Routine   0x0023a8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+           Update_OI_LEDs   0x00266a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+         Limit_Switch_Max   0x002824    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+         Limit_Switch_Min   0x00285c    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                Limit_Mix   0x002898    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                 FLO0832U   0x002916    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                 FLO0832S   0x00291a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                jI2F08Beg   0x002924    program     static C:\MCC18\SRC\TRADIT~1\MATH\cast08FP.asm
+                    FPD32   0x002938    program     extern C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                 jANotInf   0x002956    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+              jSignedZero   0x002960    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                jANotZero   0x00296a    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                    jLoop   0x002992    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                jNoAdjust   0x0029b6    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                    jNext   0x0029b8    program     static C:\MCC18\SRC\TRADIT~1\MATH\divFP.asm
+                    FPM32   0x0029de    program     extern C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                 jANotInf   0x0029fc    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+              jBothFinite   0x002a0a    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                jHaveZero   0x002a12    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+             jBothNotZero   0x002a16    program     static C:\MCC18\SRC\TRADIT~1\MATH\mulFP.asm
+                 FXD3232S   0x002ab8    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                  DA3232S   0x002ad2    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                   D3232S   0x002ae8    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                 D3232SOK   0x002af2    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                D3232SNEG   0x002af6    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                  D3232SX   0x002b16    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxd3232s.asm
+                  INT3208   0x002b20    program     extern C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                     jMax   0x002b30    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jMaxPos   0x002b34    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jMaxNeg   0x002b3a    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                    jZero   0x002b40    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                  jNotInf   0x002b44    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                    jLoop   0x002b54    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                jLoopExit   0x002b62    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+                    jExit   0x002b6c    program     static C:\MCC18\SRC\TRADIT~1\MATH\castFP08.asm
+            __FpReturnNaN   0x002b6e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+                 __FpExit   0x002b7a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnSignInf   0x002b7c    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+         __FpReturnNegInf   0x002b80    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+         __FpReturnPosInf   0x002b86    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+           jReturnPosInf0   0x002b8a    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+               jZero1and2   0x002b8e    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+       __FpReturnSignZero   0x002b94    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnNegZero   0x002b98    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+        __FpReturnPosZero   0x002ba0    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+                 __FpPack   0x002ba6    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+                  jPkLoop   0x002bb4    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+             jPkShiftDone   0x002bd0    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+               jPkRoundIt   0x002be6    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+              __FpReturnW   0x002bfe    program     extern C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+             jPkRoundDone   0x002bfe    program     static C:\MCC18\SRC\TRADIT~1\MATH\packFP.asm
+              __FpUnPackA   0x002c1e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkA1   0x002c28    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkANZ   0x002c36    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkA2   0x002c40    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkNaN   0x002c4a    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+              __FpUnPackB   0x002c4e    program     extern C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkB1   0x002c58    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 jUnpkBNZ   0x002c66    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                  jUnpkB2   0x002c70    program     static C:\MCC18\SRC\TRADIT~1\MATH\UnpackFP.asm
+                 FXM1616S   0x002c7a    program     extern C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
+               TSIGN1616A   0x002cc6    program     static C:\MCC18\SRC\TRADIT~1\MATH\fxm1616s.asm
+     Init_Serial_Port_One   0x002cd4    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+     Init_Serial_Port_Two   0x002d7a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+Serial_Port_One_Byte_Count   0x002e20    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+Serial_Port_Two_Byte_Count   0x002e40    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+     Read_Serial_Port_One   0x002e60    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+     Read_Serial_Port_Two   0x002eac    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Write_Serial_Port_One   0x002ef8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Write_Serial_Port_Two   0x002f3a    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Rx_1_ISR   0x002f7c    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Rx_2_ISR   0x002fba    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Tx_1_ISR   0x002ff8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                 Tx_2_ISR   0x003028    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               _user_putc   0x003058    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                     main   0x003090    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+    Interrupt_Handler_Low   0x0031ee    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+           Initialize_PWM   0x0032b8    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
+                      PWM   0x0032d0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
+               __string_1   0x00341c    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+               __string_0   0x003443    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+               __string_0   0x003461    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+               __string_2   0x0034a3    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+               __string_1   0x0034e0    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+               __string_0   0x00351a    program     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+          Autonomous_Init   0x003540    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+               Autonomous   0x003542    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+          Autonomous_Spin   0x003632    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
+                _do_cinit   0x003634    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                zero_test   0x00364e    program     static                          
+                get_entry   0x003656    program     static                          
+                copy_loop   0x0036a6    program     static                          
+            copy_one_byte   0x0036ac    program     static                          
+             done_copying   0x0036ba    program     static                          
+       ___return_lbl00031   0x0036d0    program     static                          
+                     done   0x0036d0    program     static                          
+            Reset_Outputs   0x0036d2    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                   printf   0x003718    program     extern C:\MCC18\src\TRADIT~1\stdclib\printf.c
+                     putc   0x0037b0    program     extern C:\MCC18\src\TRADIT~1\stdclib\putc.c
+                  FXM3232   0x003834    program     extern C:\MCC18\src\TRADIT~1\math\fxm3232.c
+       ___return_lbl00000   0x0038a2    program     static                          
+                  OpenADC   0x0038a4    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcopen.c
+                   strlen   0x00390c    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                    jLoop   0x00391c    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                     jEnd   0x003926    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\strlen.asm
+                strlenpgm   0x003928    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                    jLoop   0x003946    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                   _2jEnd   0x00395c    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                     jEnd   0x00395e    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\slenpgm.asm
+                 FXD3232U   0x003972    program     extern C:\MCC18\src\TRADIT~1\math\fxd3232u.c
+                     loop   0x003980    program     static                          
+                   _false   0x0039b4    program     static                          
+       ___return_lbl00000   0x0039b8    program     static                          
+                  ReadADC   0x0039ba    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
+                copyright   0x0039f8    program     extern C:\2008 FRC\frc_library\ifi_frc_library.c
+                 _startup   0x003a32    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+               clear_loop   0x003a44    program     static                          
+                     loop   0x003a4e    program     static                          
+       ___return_lbl00030   0x003a54    program     static                          
+                  isdigit   0x003a56    program     extern C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+                   jMatch   0x003a76    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+                 jNoMatch   0x003a78    program     static C:\MCC18\SRC\TRADIT~1\STDCLIB\isdigit.asm
+              _usart_putc   0x003a7a    program     extern C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
+                     loop   0x003a8a    program     static C:\MCC18\SRC\TRADIT~1\PMC\USART\_usartpc.asm
+            Disabled_Init   0x003a96    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+                 Disabled   0x003a98    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+            Disabled_Spin   0x003ab0    program     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\disabled.c
+              Delay10TCYx   0x003ab2    program     extern C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                     D10x   0x003aba    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+        _D10TCYXCODE_000A   0x003abc    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+        _D10TCYXCODE_000C   0x003abe    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+        _D10TCYXCODE_000E   0x003ac0    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                    D10_1   0x003ac2    program     static C:\MCC18\SRC\TRADIT~1\DELAYS\d10tcyx.asm
+                 s_digits   0x003ac8    program     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
+                 CloseADC   0x003ada    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcclose.c
+               ConvertADC   0x003ae0    program     extern C:\MCC18\src\TRADIT~1\pmc\ADC\adcconv.c
                __config_0   0x300001    program     static C:\2008 FRC\frc_library\ifi_frc_library.c
                __config_1   0x300002    program     static C:\2008 FRC\frc_library\ifi_frc_library.c
                __config_2   0x300003    program     static C:\2008 FRC\frc_library\ifi_frc_library.c
@@ -907,8 +929,8 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                      SIGN   0x000000       data     extern C:\MCC18\SRC\TRADIT~1\MATH\cmath18.asm
             __FPFLAGSbits   0x000001       data     extern C:\MCC18\SRC\TRADIT~1\MATH\cmath18.asm
                 __FPFLAGS   0x000001       data     extern C:\MCC18\SRC\TRADIT~1\MATH\cmath18.asm
-                  __REMB3   0x000002       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
                  __AARGB7   0x000002       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
+                  __REMB3   0x000002       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
                   __REMB2   0x000003       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
                  __AARGB6   0x000003       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
                   __REMB1   0x000004       data     extern C:\MCC18\SRC\TRADIT~1\MATH\aarg.asm
@@ -930,45 +952,48 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  __TEMPB1   0x000012       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
                    __TEMP   0x000013       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
                  __TEMPB0   0x000013       data     extern C:\MCC18\SRC\TRADIT~1\MATH\temparg.asm
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\teleop.c
-                  __tmp_0   0x000014       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\pwm.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\autonomous.c
                   __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\pmc\ADC\adcread.c
-                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\putc.c
-                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\printf.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  __tmp_0   0x000014       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\pwm.c
                   __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\vfprintf.c
-               Rx_1_Queue   0x000060       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Tx_1_Queue   0x000080       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Rx_2_Queue   0x0000a0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               Tx_2_Queue   0x0000c0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-       stdout_serial_port   0x0000e0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Rx_1_Queue_Full   0x0000e1       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Rx_1_Queue_Empty   0x0000e2       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_1_Queue_Read_Index   0x0000e3       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Rx_1_Queue_Write_Index   0x0000e4       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_1_Queue_Byte_Count   0x0000e5       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_1_Overrun_Errors   0x0000e6       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_1_Framing_Errors   0x0000e7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Tx_1_Queue_Full   0x0000e8       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Tx_1_Queue_Empty   0x0000e9       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_1_Queue_Read_Index   0x0000ea       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Tx_1_Queue_Write_Index   0x0000eb       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_1_Queue_Byte_Count   0x0000ec       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Rx_2_Queue_Full   0x0000ed       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Rx_2_Queue_Empty   0x0000ee       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_2_Queue_Read_Index   0x0000ef       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Rx_2_Queue_Write_Index   0x0000f0       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Rx_2_Queue_Byte_Count   0x0000f1       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_2_Overrun_Errors   0x0000f2       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-      RX_2_Framing_Errors   0x0000f3       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-          Tx_2_Queue_Full   0x0000f4       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-         Tx_2_Queue_Empty   0x0000f5       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_2_Queue_Read_Index   0x0000f6       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-   Tx_2_Queue_Write_Index   0x0000f7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-    Tx_2_Queue_Byte_Count   0x0000f8       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\serial_ports.c
-               glow_state   0x0000f9       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-            limited_value   0x0000fb       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.c
-               glow_state   0x0000fd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
+                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\printf.c
+                  __tmp_0   0x000014       data     static C:\MCC18\src\TRADIT~1\stdclib\putc.c
+               Rx_1_Queue   0x000060       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Tx_1_Queue   0x000080       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Rx_2_Queue   0x0000a0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+               Tx_2_Queue   0x0000c0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+       stdout_serial_port   0x0000e0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Rx_1_Queue_Full   0x0000e1       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Rx_1_Queue_Empty   0x0000e2       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_1_Queue_Read_Index   0x0000e3       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Rx_1_Queue_Write_Index   0x0000e4       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_1_Queue_Byte_Count   0x0000e5       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_1_Overrun_Errors   0x0000e6       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_1_Framing_Errors   0x0000e7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Tx_1_Queue_Full   0x0000e8       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Tx_1_Queue_Empty   0x0000e9       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_1_Queue_Read_Index   0x0000ea       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Tx_1_Queue_Write_Index   0x0000eb       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_1_Queue_Byte_Count   0x0000ec       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Rx_2_Queue_Full   0x0000ed       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Rx_2_Queue_Empty   0x0000ee       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_2_Queue_Read_Index   0x0000ef       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Rx_2_Queue_Write_Index   0x0000f0       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Rx_2_Queue_Byte_Count   0x0000f1       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_2_Overrun_Errors   0x0000f2       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+      RX_2_Framing_Errors   0x0000f3       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+          Tx_2_Queue_Full   0x0000f4       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+         Tx_2_Queue_Empty   0x0000f5       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_2_Queue_Read_Index   0x0000f6       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+   Tx_2_Queue_Write_Index   0x0000f7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+    Tx_2_Queue_Byte_Count   0x0000f8       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\serial_ports.c
+                  pwm01_1   0x0000f9       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm02_1   0x0000fa       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm03_1   0x0000fb       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+                  pwm04_1   0x0000fc       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\teleop.c
+            limited_value   0x0000fd       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_code.c
           SPI_Tx_Buffer_0   0x000100       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
           SPI_Tx_Buffer_1   0x000120       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
           SPI_Rx_Buffer_0   0x000140       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
@@ -983,17 +1008,15 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    txdata   0x00018c       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
                    rxdata   0x0001ac       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
                statusflag   0x0001cc       data     extern C:\2008 FRC\frc_library\ifi_frc_library.c
-                     prom   0x0001cd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                curr_byte   0x0001d0       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               curr_entry   0x0001d2       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-                 data_ptr   0x0001d4       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               Old_Port_B   0x0001d7       data     extern C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-       disabled_init_flag   0x0001d8       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-     autonomous_init_flag   0x0001d9       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-         teleop_init_flag   0x0001da       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_frc.c
-               glow_state   0x0001db       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-               glow_state   0x0001dd       data     static C:\Users\Coderz\Desktop\MPLab and C code\sweet feet\ifi_code.h
-                   stdout   0x0001df       data     extern C:\MCC18\src\TRADIT~1\stdclib\stdout.c
+                     prom   0x0001cd       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                curr_byte   0x0001d0       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+               curr_entry   0x0001d2       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                 data_ptr   0x0001d4       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+               Old_Port_B   0x0001d7       data     extern E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+       disabled_init_flag   0x0001d8       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+     autonomous_init_flag   0x0001d9       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+         teleop_init_flag   0x0001da       data     static E:\ifi_frc_simple_30\ifi_frc_simple_30\ifi_frc.c
+                   stdout   0x0001db       data     extern C:\MCC18\src\TRADIT~1\stdclib\stdout.c
              SSP2CON2bits   0x000f62       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  SSP2CON2   0x000f62       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  SSP2CON1   0x000f63       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1002,18 +1025,18 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  SSP2STAT   0x000f64       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSP2ADD   0x000f65       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSP2BUF   0x000f66       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 ECCP2DEL   0x000f67       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              ECCP2DELbits   0x000f67       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 ECCP2DEL   0x000f67       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               ECCP2ASbits   0x000f68       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   ECCP2AS   0x000f68       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 ECCP3DEL   0x000f69       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              ECCP3DELbits   0x000f69       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  ECCP3AS   0x000f6a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 ECCP3DEL   0x000f69       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               ECCP3ASbits   0x000f6a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  ECCP3AS   0x000f6a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                RCSTA2bits   0x000f6b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    RCSTA2   0x000f6b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               TXSTA2bits   0x000f6c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    TXSTA2   0x000f6c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+               TXSTA2bits   0x000f6c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    TXREG2   0x000f6d       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    RCREG2   0x000f6e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    SPBRG2   0x000f6f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1036,44 +1059,44 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  BAUDCON2   0x000f7c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              BAUDCON2bits   0x000f7c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SPBRGH2   0x000f7d       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              BAUDCONbits   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-             BAUDCON1bits   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 BAUDCON1   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   BAUDCON   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  SPBRGH1   0x000f7f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 BAUDCON1   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+             BAUDCON1bits   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              BAUDCONbits   0x000f7e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    SPBRGH   0x000f7f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  SPBRGH1   0x000f7f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTAbits   0x000f80       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PORTA   0x000f80       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTBbits   0x000f81       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PORTB   0x000f81       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTCbits   0x000f82       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PORTC   0x000f82       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                PORTDbits   0x000f83       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PORTD   0x000f83       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                PORTEbits   0x000f84       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                PORTDbits   0x000f83       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PORTE   0x000f84       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    PORTF   0x000f85       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                PORTEbits   0x000f84       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTFbits   0x000f85       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    PORTG   0x000f86       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    PORTF   0x000f85       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTGbits   0x000f86       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    PORTH   0x000f87       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    PORTG   0x000f86       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTHbits   0x000f87       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    PORTJ   0x000f88       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    PORTH   0x000f87       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 PORTJbits   0x000f88       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    PORTJ   0x000f88       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATAbits   0x000f89       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATA   0x000f89       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                     LATB   0x000f8a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATBbits   0x000f8a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                     LATB   0x000f8a       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATC   0x000f8b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATCbits   0x000f8b       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATD   0x000f8c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATDbits   0x000f8c       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATE   0x000f8d       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATEbits   0x000f8d       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 LATFbits   0x000f8e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATF   0x000f8e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                     LATG   0x000f8f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 LATFbits   0x000f8e       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATGbits   0x000f8f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                     LATG   0x000f8f       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATH   0x000f90       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  LATHbits   0x000f90       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      LATJ   0x000f91       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1082,9 +1105,9 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                 TRISAbits   0x000f92       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      DDRA   0x000f92       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  DDRAbits   0x000f92       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    TRISB   0x000f93       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      DDRB   0x000f93       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  DDRBbits   0x000f93       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    TRISB   0x000f93       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 TRISBbits   0x000f93       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  DDRCbits   0x000f94       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      DDRC   0x000f94       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1156,10 +1179,10 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    RCREG1   0x000fae       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    SPBRG1   0x000faf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     SPBRG   0x000faf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               PSPCONbits   0x000fb0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    PSPCON   0x000fb0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                T3CONbits   0x000fb1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+               PSPCONbits   0x000fb0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     T3CON   0x000fb1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                T3CONbits   0x000fb1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     TMR3L   0x000fb2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     TMR3H   0x000fb3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 CMCONbits   0x000fb4       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1176,16 +1199,16 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                     CCPR3   0x000fb8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    CCPR3H   0x000fb9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               CCP2CONbits   0x000fba       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  CCP2CON   0x000fba       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  ECCP2CON   0x000fba       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              ECCP2CONbits   0x000fba       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  CCP2CON   0x000fba       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     CCPR2   0x000fbb       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    CCPR2L   0x000fbb       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    CCPR2H   0x000fbc       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              CCP1CONbits   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  CCP1CON   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  ECCP1CON   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              ECCP1CONbits   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  CCP1CON   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              CCP1CONbits   0x000fbd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    CCPR1L   0x000fbe       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     CCPR1   0x000fbe       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    CCPR1H   0x000fbf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1193,45 +1216,45 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                    ADCON2   0x000fc0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    ADCON1   0x000fc1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                ADCON1bits   0x000fc1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                   ADCON0   0x000fc2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                ADCON0bits   0x000fc2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                   ADCON0   0x000fc2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     ADRES   0x000fc3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    ADRESL   0x000fc3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    ADRESH   0x000fc4       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 SSP1CON2   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+             SSP1CON2bits   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               SSPCON2bits   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSPCON2   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-             SSP1CON2bits   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 SSP1CON2   0x000fc5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                 SSP1CON1   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              SSP1CON1bits   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              SSPCON1bits   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                 SSP1CON1   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSPCON1   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              SSPCON1bits   0x000fc6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSPSTAT   0x000fc7       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
               SSPSTATbits   0x000fc7       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
              SSP1STATbits   0x000fc7       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  SSP1STAT   0x000fc7       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  SSP1ADD   0x000fc8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    SSPADD   0x000fc8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                   SSPBUF   0x000fc9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  SSP1ADD   0x000fc8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   SSP1BUF   0x000fc9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                T2CONbits   0x000fca       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                   SSPBUF   0x000fc9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     T2CON   0x000fca       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                T2CONbits   0x000fca       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                       PR2   0x000fcb       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      TMR2   0x000fcc       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                T1CONbits   0x000fcd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     T1CON   0x000fcd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                T1CONbits   0x000fcd       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     TMR1L   0x000fce       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     TMR1H   0x000fcf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  RCONbits   0x000fd0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      RCON   0x000fd0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               WDTCONbits   0x000fd1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    WDTCON   0x000fd1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              HLVDCONbits   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                  HLVDCON   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                   LVDCON   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+               WDTCONbits   0x000fd1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                LVDCONbits   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                   OSCCON   0x000fd3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                   LVDCON   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                  HLVDCON   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              HLVDCONbits   0x000fd2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                OSCCONbits   0x000fd3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                   OSCCON   0x000fd3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                 T0CONbits   0x000fd5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     T0CON   0x000fd5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     TMR0L   0x000fd6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1247,8 +1270,8 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  POSTINC2   0x000fde       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     INDF2   0x000fdf       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                       BSR   0x000fe0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    FSR1L   0x000fe1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      FSR1   0x000fe1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    FSR1L   0x000fe1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     FSR1H   0x000fe2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    PLUSW1   0x000fe3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   PREINC1   0x000fe4       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
@@ -1264,22 +1287,22 @@ Serial_Port_Two_Byte_Count   0x0020a0    program     extern C:\Users\Coderz\Desk
                  POSTDEC0   0x000fed       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                  POSTINC0   0x000fee       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     INDF0   0x000fef       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              INTCON3bits   0x000ff0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   INTCON3   0x000ff0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-              INTCON2bits   0x000ff1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              INTCON3bits   0x000ff0       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   INTCON2   0x000ff1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-               INTCONbits   0x000ff2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+              INTCON2bits   0x000ff1       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    INTCON   0x000ff2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                    PRODL   0x000ff3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+               INTCONbits   0x000ff2       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                      PROD   0x000ff3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                    PRODL   0x000ff3       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                     PRODH   0x000ff4       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    TABLAT   0x000ff5       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                   TBLPTR   0x000ff6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   TBLPTRL   0x000ff6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                   TBLPTR   0x000ff6       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   TBLPTRH   0x000ff7       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                   TBLPTRU   0x000ff8       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
-                      PCL   0x000ff9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                        PC   0x000ff9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
+                      PCL   0x000ff9       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    PCLATH   0x000ffa       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                    PCLATU   0x000ffb       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm
                STKPTRbits   0x000ffc       data     extern C:\MCC18\SRC\TRADIT~1\PROC\p18f8722.asm

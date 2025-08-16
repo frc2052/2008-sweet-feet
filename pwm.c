@@ -2,9 +2,9 @@
 *
 *	TITLE:		pwm.c
 *
-*	VERSION:	0.1 (Beta)                           
+*	VERSION:	0.2 (Beta)                           
 *
-*	DATE:		29-Dec-2006
+*	DATE:		19-Jan-2008
 *
 *	AUTHOR:		R. Kevin Watson
 *				kevinw@jpl.nasa.gov
@@ -33,10 +33,12 @@
 *	DATE         REV  DESCRIPTION
 *	-----------  ---  ----------------------------------------------------------
 *	29-Dec-2006  0.1  RKW - Original code.
+*	19-Jan-2008  0.2  RKW - Modified PWM() to execute faster by using unsigned
+*	                  interger calculations instead of signed integer. 
 *
 *******************************************************************************/
 
-#include <p18cxxx.h>
+#include "ifi_frc.h"
 #include "pwm.h"
 
 /*******************************************************************************
@@ -98,10 +100,10 @@ void Initialize_PWM(void)
 *******************************************************************************/
 void PWM(unsigned char pwm_13, unsigned char pwm_14, unsigned char pwm_15, unsigned char pwm_16)
 {
-	int temp_pwm_13;
-	int temp_pwm_14;
-	int temp_pwm_15;
-	int temp_pwm_16;
+	unsigned int temp_pwm_13;
+	unsigned int temp_pwm_14;
+	unsigned int temp_pwm_15;
+	unsigned int temp_pwm_16;
 
 	// stop timer 3
 	T3CONbits.TMR3ON = 0;
@@ -118,23 +120,23 @@ void PWM(unsigned char pwm_13, unsigned char pwm_14, unsigned char pwm_15, unsig
 
 	// calculate the number of 100 ns timer ticks 
 	// needed to match the desired PWM pulse width 
-	temp_pwm_13 = (PWM_13_GAIN * ((int)pwm_13 - 127)) + PWM_13_CENTER;
-	temp_pwm_14 = (PWM_14_GAIN * ((int)pwm_14 - 127)) + PWM_14_CENTER;
-	temp_pwm_15 = (PWM_15_GAIN * ((int)pwm_15 - 127)) + PWM_15_CENTER;
-	temp_pwm_16 = (PWM_16_GAIN * ((int)pwm_16 - 127)) + PWM_16_CENTER;
+	temp_pwm_13 = ((unsigned int)pwm_13 * PWM_13_GAIN) + PWM_13_CENTER - ((unsigned int)127 * PWM_13_GAIN);
+	temp_pwm_14 = ((unsigned int)pwm_14 * PWM_14_GAIN) + PWM_14_CENTER - ((unsigned int)127 * PWM_14_GAIN);
+	temp_pwm_15 = ((unsigned int)pwm_15 * PWM_15_GAIN) + PWM_15_CENTER - ((unsigned int)127 * PWM_15_GAIN);
+	temp_pwm_16 = ((unsigned int)pwm_16 * PWM_16_GAIN) + PWM_16_CENTER - ((unsigned int)127 * PWM_16_GAIN);
 
 	// load the CCP compare registers
-	CCPR2L = LOBYTE((unsigned int)temp_pwm_13);
-	CCPR2H = HIBYTE((unsigned int)temp_pwm_13);
+	CCPR2L = LOBYTE(temp_pwm_13);
+	CCPR2H = HIBYTE(temp_pwm_13);
 
-	CCPR3L = LOBYTE((unsigned int)temp_pwm_14);
-	CCPR3H = HIBYTE((unsigned int)temp_pwm_14);
+	CCPR3L = LOBYTE(temp_pwm_14);
+	CCPR3H = HIBYTE(temp_pwm_14);
 
-	CCPR4L = LOBYTE((unsigned int)temp_pwm_15);
-	CCPR4H = HIBYTE((unsigned int)temp_pwm_15);
+	CCPR4L = LOBYTE(temp_pwm_15);
+	CCPR4H = HIBYTE(temp_pwm_15);
 
-	CCPR5L = LOBYTE((unsigned int)temp_pwm_16);
-	CCPR5H = HIBYTE((unsigned int)temp_pwm_16);
+	CCPR5L = LOBYTE(temp_pwm_16);
+	CCPR5H = HIBYTE(temp_pwm_16);
 
 	// disable all interrupts to prevent an interrupt routine
 	// from executing after the CCP hardware is initialized

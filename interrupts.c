@@ -2,7 +2,7 @@
 *
 *	TITLE:		interrupts.c 
 *
-*	VERSION:	0.4 (Beta)                           
+*	VERSION:	0.3 (Beta)                           
 *
 *	DATE:		03-Jan-2008
 *
@@ -11,6 +11,8 @@
 *
 *	COMMENTS:	This file contains template interrupt initialization & handling
 *				code for the IFI FRC robot controller.
+*
+*				This version is compatible with Microchip C18 3.0+ only.
 *
 *               This file best viewed with tabs set to four.
 *
@@ -23,21 +25,19 @@
 *
 ********************************************************************************
 *
-*	Change log:
+*	CHANGE LOG:
 *
 *	DATE         REV  DESCRIPTION
 *	-----------  ---  ----------------------------------------------------------
 *	22-Dec-2003  0.1  RKW Original
 *	25-Feb-2004  0.2  RKW - Added the ability to clear the interrupt flag before
 *	                  enabling the interrupt.
-*	24-Dec-2007  0.3  RKW - Modified code to be compatible with version 3.0+
-*	                  of the Microchip C18 compiler.
-*	03-Jan-2008  0.4  RKW - Renamed all ISRs for consistancy across all
+*	03-Jan-2008  0.3  RKW - Renamed all ISRs for consistancy across all
 *	                  modules of the new robot controller code.
 *
 *******************************************************************************/
 
-#include <p18cxxx.h>
+#include "ifi_frc.h"
 #include "interrupts.h"
 
 /*******************************************************************************
@@ -65,13 +65,13 @@ void Initialize_Int_1(void)
 	INTCON3bits.INT2IP = 0;		// 0: interrupt 1 is low priority (leave at 0 for IFI controllers)
 								// 1: interrupt 1 is high priority
 								//
-	INTCON2bits.INTEDG2 = 0;	// 0: trigger on the falling-edge
+	INTCON2bits.INTEDG2 = 1;	// 0: trigger on the falling-edge
 								// 1: trigger on the rising-edge
 								//
 	INTCON3bits.INT2IF = 0;		// 0: external interrupt 1 hasn't happened (set to 0 before enabling the interrupt)
 								// 1: external interrupt 1 has happened
 								//
-	INTCON3bits.INT2IE = 0;		// 0: disable interrupt	1
+	INTCON3bits.INT2IE = 1;		// 0: disable interrupt	1
 								// 1: enable interrupt 1
 }
 #endif
@@ -100,13 +100,13 @@ void Initialize_Int_2(void)
 	INTCON2bits.INT3IP = 0;		// 0: interrupt 2 is low priority (leave at 0 for IFI controllers)
 								// 1: interrupt 2 is high priority
 								//
-	INTCON2bits.INTEDG3 = 0;	// 0: trigger on the falling-edge
+	INTCON2bits.INTEDG3 = 1;	// 0: trigger on the falling-edge
 								// 1: trigger on the rising-edge
 								//
 	INTCON3bits.INT3IF = 0;		// 0: external interrupt 2 hasn't happened (set to 0 before enabling the interrupt)
 								// 1: external interrupt 2 has happened
 								//
-	INTCON3bits.INT3IE = 0;		// 0: disable interrupt	2
+	INTCON3bits.INT3IE = 1;		// 0: disable interrupt	2
 								// 1: enable interrupt 2
 }
 #endif
@@ -141,7 +141,7 @@ void Initialize_Int_3_6(void)
 	INTCONbits.RBIF = 0;		// 0: none of the interrupt 3-6 pins has changed state (set to 0 before enabling the interrupts)
 								// 1: at least one of the interrupt 3-6 pins has changed state
 								//
-	INTCONbits.RBIE = 0;		// 0: disable interrupts 3-6
+	INTCONbits.RBIE = 1;		// 0: disable interrupts 3-6
 								// 1: enable interrupts 3-6
 }
 #endif						  
@@ -219,7 +219,7 @@ void Int_2_ISR(void)
 *	COMMENTS:
 *
 *******************************************************************************/
-#ifdef ENABLE_INT_3_6_ISR
+#ifdef ENABLE_INT_3_ISR
 #pragma tmpdata low_isr_tmpdata
 void Int_3_ISR(unsigned char RB4_State)
 {
@@ -245,7 +245,7 @@ void Int_3_ISR(unsigned char RB4_State)
 *	COMMENTS:
 *
 *******************************************************************************/
-#ifdef ENABLE_INT_3_6_ISR
+#ifdef ENABLE_INT_4_ISR
 #pragma tmpdata low_isr_tmpdata
 void Int_4_ISR(unsigned char RB5_State)
 {
@@ -271,7 +271,7 @@ void Int_4_ISR(unsigned char RB5_State)
 *	COMMENTS:
 *
 *******************************************************************************/
-#ifdef ENABLE_INT_3_6_ISR
+#ifdef ENABLE_INT_5_ISR
 #pragma tmpdata low_isr_tmpdata
 void Int_5_ISR(unsigned char RB6_State)
 {
@@ -297,7 +297,7 @@ void Int_5_ISR(unsigned char RB6_State)
 *	COMMENTS:
 *
 *******************************************************************************/
-#ifdef ENABLE_INT_3_6_ISR
+#ifdef ENABLE_INT_6_ISR
 #pragma tmpdata low_isr_tmpdata
 void Int_6_ISR(unsigned char RB7_State)
 {

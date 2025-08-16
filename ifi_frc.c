@@ -25,7 +25,7 @@
 *	31-Dec-2007  0.3  RKW - Added calls to Autonomous_Init() and Teleop_Init().
 *
 *******************************************************************************/
-#include <stdio.h>
+
 #include "ifi_frc.h"
 #include "pwm.h"
 #include "timers.h"
@@ -264,6 +264,55 @@ void Interrupt_Handler_Low()
 		Rx_2_ISR(); // call the rx2 interrupt handler (in serial_ports.c)
 		#endif
 	}
+
+	#ifdef ENABLE_INT_1  
+	else if (INTCON3bits.INT2IF && INTCON3bits.INT2IE) // external interrupt 1?
+	{ 
+		INTCON3bits.INT2IF = 0; // clear the interrupt flag
+		Int_1_ISR(); // call the interrupt 1 handler (in interrupts.c or encoder.c)
+	}
+	#endif
+	#ifdef ENABLE_INT_2 
+	else if (INTCON3bits.INT3IF && INTCON3bits.INT3IE) // external interrupt 2?
+	{
+		INTCON3bits.INT3IF = 0; // clear the interrupt flag
+		Int_2_ISR(); // call the interrupt 2 handler (in interrupts.c or encoder.c)
+	}
+	#endif
+	#ifdef ENABLE_INT_3_6 
+	else if (INTCONbits.RBIF && INTCONbits.RBIE) // external interrupts 3 through 6?
+	{
+		Port_B = PORTB; // remove the "mismatch condition" by reading port b            
+		INTCONbits.RBIF = 0; // clear the interrupt flag
+		Port_B_Delta = Port_B ^ Old_Port_B; // determine which bits have changed
+		Old_Port_B = Port_B; // save a copy of port b for next time around
+	 
+		#ifdef ENABLE_INT_3
+		if(Port_B_Delta & 0x10) // did external interrupt 3 change state?
+		{
+			Int_3_ISR(Port_B & 0x10 ? 1 : 0); // call the interrupt 3 handler (in interrupts.c or encoder.c)
+		}
+		#endif
+		#ifdef ENABLE_INT_4
+		if(Port_B_Delta & 0x20) // did external interrupt 4 change state?
+		{
+			Int_4_ISR(Port_B & 0x20 ? 1 : 0); // call the interrupt 4 handler (in interrupts.c or encoder.c)
+		}
+		#endif
+		#ifdef ENABLE_INT_5
+		if(Port_B_Delta & 0x40) // did external interrupt 5 change state?
+		{
+			Int_5_ISR(Port_B & 0x40 ? 1 : 0); // call the interrupt 5 handler (in interrupts.c or encoder.c)
+		}
+		#endif
+		#ifdef ENABLE_INT_6
+		if(Port_B_Delta & 0x80) // did external interrupt 6 change state?
+		{
+			Int_6_ISR(Port_B & 0x80 ? 1 : 0); // call the interrupt 6 handler (in interrupts.c or encoder.c)
+		}
+		#endif
+	}
+	#endif
 	#ifdef ENABLE_TIMER_0
 	else if (INTCONbits.TMR0IF && INTCONbits.TMR0IE) // timer 0 interrupt?
 	{
@@ -297,46 +346,6 @@ void Interrupt_Handler_Low()
 	{
 		PIR3bits.TMR4IF = 0; // clear the timer 4 interrupt flag
 		Timer_4_ISR(); // call the timer 4 interrupt handler (in timers.c)
-	}
-	#endif
-	#ifdef ENABLE_INT_1  
-	else if (INTCON3bits.INT2IF && INTCON3bits.INT2IE) // external interrupt 1?
-	{ 
-		INTCON3bits.INT2IF = 0; // clear the interrupt flag
-		Int_1_ISR(); // call the interrupt 1 handler (in interrupts.c)
-	}
-	#endif
-	#ifdef ENABLE_INT_2 
-	else if (INTCON3bits.INT3IF && INTCON3bits.INT3IE) // external interrupt 2?
-	{
-		INTCON3bits.INT3IF = 0; // clear the interrupt flag
-		Int_2_ISR(); // call the interrupt 2 handler (in interrupts.c)
-	}
-	#endif
-	#ifdef ENABLE_INT_3_6 
-	else if (INTCONbits.RBIF && INTCONbits.RBIE) // external interrupts 3 through 6?
-	{
-		Port_B = PORTB; // remove the "mismatch condition" by reading port b            
-		INTCONbits.RBIF = 0; // clear the interrupt flag
-		Port_B_Delta = Port_B ^ Old_Port_B; // determine which bits have changed
-		Old_Port_B = Port_B; // save a copy of port b for next time around
-	 
-		if(Port_B_Delta & 0x10) // did external interrupt 3 change state?
-		{
-			Int_3_ISR(Port_B & 0x10 ? 1 : 0); // call the interrupt 3 handler (in interrupts.c)
-		}
-		if(Port_B_Delta & 0x20) // did external interrupt 4 change state?
-		{
-			Int_4_ISR(Port_B & 0x20 ? 1 : 0); // call the interrupt 4 handler (in interrupts.c)
-		}
-		if(Port_B_Delta & 0x40) // did external interrupt 5 change state?
-		{
-			Int_5_ISR(Port_B & 0x40 ? 1 : 0); // call the interrupt 5 handler (in interrupts.c)
-		}
-		if(Port_B_Delta & 0x80) // did external interrupt 6 change state?
-		{
-			Int_6_ISR(Port_B & 0x80 ? 1 : 0); // call the interrupt 6 handler (in interrupts.c)
-		}
 	}
 	#endif 
 	else if (PIR1bits.TX1IF && PIE1bits.TX1IE) // tx1 interrupt?

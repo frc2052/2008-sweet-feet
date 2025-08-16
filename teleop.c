@@ -28,7 +28,6 @@
 *
 *******************************************************************************/
 
-#include <stdio.h>
 #include "ifi_frc.h"
 #include "pwm.h"
 #include "timers.h"
@@ -37,6 +36,49 @@
 #include "ifi_code.h"
 #include "teleop.h"
 
+int intMax(int x, int y)
+{
+	int max = x;
+	if(y > max)
+	{
+   		max = y;
+	}
+   return max;
+}
+
+int intABS(int i)
+{ 
+	if (i < 0)
+		return -i;
+	else
+		return i;
+}
+int joysticklimit(int inp)
+{
+	if(inp < 127)
+		{
+			inp += 1;
+			return inp;
+		}
+	else if (inp > 127)
+		{
+			inp -= 1;
+			return inp;
+		}
+	else
+		{
+			return inp;
+		}
+}
+long curvey (unsigned char precurvey)
+{
+    long postcurvey = 0;
+    postcurvey =  ((long)precurvey - 127);
+    postcurvey = ((postcurvey) * (postcurvey) * (postcurvey));
+    postcurvey = ((postcurvey) / (128 * 128));
+    postcurvey = (postcurvey) + (127);
+    return postcurvey;
+}
 /*******************************************************************************
 *
 *	FUNCTION:		Initialization()
@@ -100,8 +142,7 @@ void Initialization(void)
 	rc_dig_out17 = 0;
 	rc_dig_out18 = 0;
 
-	// initialize timers and external interrupts here
-	// (see timers.c/.h and interrupts.c/.h)
+	// Initialize timers and interrupts here
 
 
 	printf("IFI User Processor Initialized ...\r\n");
@@ -126,7 +167,6 @@ void Initialization(void)
 *******************************************************************************/
 void Teleop_Init(void)
 {
-
 }
 
 /*******************************************************************************
@@ -150,16 +190,137 @@ void Teleop_Init(void)
 *******************************************************************************/
 void Teleop(void)
 {
-	if (rc_dig_in01 == 1) {
-		mechanum(); //mechanum drive
-		} else {
-		tank();
-	}
-	Update_OI_LEDs();	// update leds
-	button_map(); //button mapping
-	lift();
+
+	printf("----------------------------------------------------- \r \n");
+//	printf("Pre Mech- Port 1 X: %d, Port 1 Y: %d Port 2 X: %d \r \n", p1_x, p1_y, p2_x);
+
+if (p1_sw_trig == 1 || p2_sw_trig ==1)
+{
+// enable this to use IFI's default robot code
+	Default_Routine();	// located in ifi_code.c
+}
+else {
+	//enable mechanum function
+	Mechanum(); //located right below this you freakin idiot
+}
+	// update the state of the LEDs on the operator interface
+	Lift();
+	Update_OI_LEDs();		// located in ifi_code.c
+
 }
 
+
+/****************************************************************
+Errr... Yea. Mechanum. Woot? Lolololololz.
+**************************************************************/
+
+
+void Mechanum(void)
+{
+    signed int prepwm01, prepwm02, prepwm03, prepwm04, wFL, wFR, wRL, wRR, velocity, rotation, strafe, wMax;
+    static char pwm01_1, pwm02_1, pwm03_1, pwm04_1;
+
+    velocity = ((curvey((int)p1_y)) - 127);
+    rotation = ((curvey((int)p1_x) - 127) / 2);;
+    strafe = ((curvey((int)p2_x)) - 127);
+
+//printf("Velocity: %d  Rotation: %d  Strafe: %d \r \n", velocity, rotation, strafe);
+  /*velocity = deadband(p1_y,127,15);
+    rotation = deadband(p1_x,127,15);
+    strafe = deadband(p2_x,127,15);*/
+   
+   /* velocity = ctbl[joysticklimit(p1_y)];
+    rotation = (ctbl[joysticklimit(p1_x)] / 2);
+    strafe = ctbl[joysticklimit(p2_x)];
+*/
+   
+    wFL = velocity - rotation - strafe;
+    wFR = velocity + rotation + strafe;
+    wRL = velocity - rotation + strafe;
+    wRR = velocity + rotation - strafe;
+
+//printf("Wheels before wMax- FL: %d FR: %d RL: %d RR: %d \r \n", wFL, wFR, wRL, wRR);
+  /* wMax = intMax(127, intABS(wFL));
+   wMax = intMax(wMax, intABS(wFR));
+   wMax = intMax(wMax, intABS(wRL));
+   wMax = intMax(wMax, intABS(wRR));
+
+
+    wFL = (wFL / wMax);
+    wFR = (wFR * 127 / wMax);
+    wRL = (wRL / wMax);
+    wRR = (wRR * 127 / wMax); */
+
+  if (-127 > wFL || wFL > 127 || -127 > wFR || wFR > 127 || -127 > wRL || wRL > 127 || -127 > wRR || wRR > 127)
+    {     
+        printf("Received an unexpected number FL: %d FR: %d RL: %d RR: %d /n", wFL, wFR, wRL, wRR);
+    }
+else
+    {
+
+  
+  // printf("Wheels after wMax- FL: %d FR: %d RL: %d RR: %d \r \n", wFL, wFR, wRL, wRR);
+
+    prepwm01 = wFL + 127;
+    prepwm02 = 127 - wFR;
+    prepwm03 = wRL + 127;
+    prepwm04 = 127 - wRR;   
+//printf("prePwms- prepwm01: %d prepwm02: %d prepwm03: %d prepwm04: %d \r \n", prepwm01, prepwm02, prepwm03, prepwm04);
+
+//Trying to fix issues with sensitive joysticks (below)
+
+
+if ((prepwm01 < 134) && (prepwm01 > 120))
+{
+prepwm01 = 127;
+}
+if ((prepwm02 < 134) && (prepwm02 > 120))
+{
+prepwm02 = 127;
+}
+if (prepwm03 < 134 && prepwm03 > 120)
+{
+prepwm03 = 127;
+}
+if (prepwm04 < 134 && prepwm04 > 120)
+{
+prepwm04 = 127;
+}
+
+
+    pwm01 = prepwm01;
+    pwm02 = prepwm02;
+    pwm03 = prepwm03;
+    pwm04 = prepwm04;
+
+//printf("PWMS- pwm01: %d , pwm02: %d , pwm03: %d , pwm04: %d \r \n", pwm01, pwm02, pwm03, pwm04);
+//printf("Wheels- FL: %d FR: %d RL: %d RR: %d \r \n", wFL, wFR, wRL, wRR);
+//printf("wMax: %d Port 1 Y: %d , Port 1 X: %d , Port 2 X: %d \r", wMax, p1_y, p1_x, p2_x);
+
+    /*if (((intABS((char)pwm01 - pwm01_1)) > 0 ) || ((intABS((char)pwm02 - pwm02_1)) > 0 ) || ((intABS((char)pwm03 - pwm03_1)) > 0 ) || ((intABS((char)pwm04 - pwm04_1)) > 0 )) {
+        printf(" pwm01: %d , pwm02: %d , pwm03: %d , pwm04: %d \r", pwm01, pwm02, pwm03, pwm04);
+        printf(" Port 1 Y: %d , Port 1 X: %d , Port 2 X: %d \r", p1_y, p1_x, p2_x);
+    }
+
+    pwm01_1 = intABS(pwm01 - 127);
+    pwm02_1 = intABS(pwm02 - 127);
+    pwm03_1 = intABS(pwm03 - 127);
+    pwm04_1 = intABS(pwm04 - 127);*/
+}
+}
+/*******************************************************************************
+Srsly, the 80 bajillion asterisks are pointles. W/e. I guess we'll go on 
+to the lifting code now. 
+kthxnai
+********************************************************************************/
+void Lift()
+{
+pwm05 = p4_y;
+pwm06 = p4_x;
+/**************************************************************************
+lolwuddacrapisdatthang^^^
+* ******* 87fsdugio;wer ********/
+}
 /*******************************************************************************
 *
 *	FUNCTION:		Teleop_Spin()
@@ -181,104 +342,3 @@ void Teleop_Spin(void)
 {
 
 }
-
-/*******************************************************************************
-Mechanum and Tank drive code
-*******************************************************************************/
-
-
-void mechanum(void)
-{
-    signed int wFL, wFR, wRL, wRR, velocity, rotation, strafe;
-
-    velocity = ((int)p1_y - 127);
-    rotation = ((int)p1_x - 127);
-    strafe = ((int)p2_x - 127);
-   
-    wFL = velocity - rotation - strafe;
-    wFR = velocity + rotation + strafe;
-    wRL = velocity - rotation + strafe;
-    wRR = velocity + rotation - strafe;
-
-
-    pwm01 = (int)wFL + 127;
-    pwm02 = 127 - (int)wFR;
-    pwm03 = (int)wRL + 127;
-    pwm04 = 127 - (int)wRR;   
-
-	
-/* DEBUG
-	printf("PWMS- pwm01: %d , pwm02: %d , pwm03: %d , pwm04: %d \r \n", pwm01, pwm02, pwm03, pwm04);
-	printf("Wheels- FL: %d FR: %d RL: %d RR: %d \r \n", wFL, wFR, wRL, wRR);
-	printf("Port 1 Y: %d , Port 1 X: %d , Port 2 X: %d \r", p1_y, p1_x, p2_x);
-*/
-}
-
-void tank(void)
-{
-    signed int wL, wR, velocity, rotation;
-	velocity = ((int)p1_y - 127);
-    rotation = ((int)p1_x - 127);
-
-	wL = velocity - rotation;
-    wR = velocity + rotation;
-
-	pwm01 = wL + 127;
-	pwm02 = wR + 127;
-
-}
-
-
-/********************************************************
-maps buttons to functions
-*******************************************************/
-
-void button_map(void) 
-{
-
-
-	if (fire ==1) {
-		relay1_fwd = 1;
-		relay1_rev = 0;
-	} else {
-		relay1_fwd = 0;
-		relay1_rev = 0;
-	}
-	relay2_fwd = comp_sw;
-	relay2_rev = 0;
-	relay2_fwd = light_sw;
-	relay2_rev = 0;
-}
-
-/*****************************************************
-lift arm up/down
-*******************************************************/
-
-void lift(void) 
-{
-pwm05 = (p3_y);
-}
-
-void Update_OI_LEDs(void)
-{
-	if(user_display_mode == 0)
-	{
-		// joystick is in full reverse position
-      		Pwm1_green = relay2_fwd;		// turn PWM1 green LED off
-      		Pwm1_red = !relay2_fwd;		// turn PWM1 red LED on				// joystick is in neutral position
-			Pwm2_green = relay1_fwd;		// turn PWM2 green LED on
-			Pwm2_red = !relay1_fwd;		// turn PWM2 red LED on
-		Relay1_green = 0;	// LED is on when Relay 1 is FWD
-		Relay1_red = 1;	// LED is on when Relay 1 is Not fwd
-		Relay2_green = 0;	// LED is on when Relay 2 is FWD
-		Relay2_red = 1;	// LED is on when Relay 2 is not fwd
-	// update the "Switch 1", "Switch 2" and "Switch 3" LEDs
-	Switch1_LED = 1;
-	Switch2_LED = 0; 
-	Switch3_LED = 0;
-	}
-  	else  /* User Mode is On - displays data in OI 4-digit display*/
-	{
-		User_Mode_byte = backup_voltage * 10;
-	}
-}   

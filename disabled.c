@@ -28,7 +28,6 @@
 *
 *******************************************************************************/
 
-#include <stdio.h>
 #include "ifi_frc.h"
 #include "pwm.h"
 #include "timers.h"
@@ -82,14 +81,7 @@ void Disabled_Init(void)
 *******************************************************************************/
 void Disabled(void)
 {
-Pwm1_red = 1;
-Pwm2_red = 1;
-Relay1_red = 1;
-Relay2_red = 1;
-Switch3_LED = 0;
-Switch2_LED = 1;
-Switch1_LED = 0;
-printf("I have disabled your robot. You have lost all control. \r");
+printf("Robit is disabled -------  Wes Borked it ------- MPLAB suxorz \r \n");
 }
 
 /*******************************************************************************

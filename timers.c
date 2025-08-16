@@ -12,6 +12,8 @@
 *	COMMENTS:	This file contains template timer initialization & interrupt
 *				handling code for the IFI FRC robot controller.
 *
+*				This version is compatible with Microchip C18 3.0+ only.
+*
 *               This file best viewed with tabs set to four.
 *
 *				You are free to use this source code for any non-commercial
@@ -28,12 +30,12 @@
 *	DATE         REV  DESCRIPTION
 *	-----------  ---  ----------------------------------------------------------
 *	24-Dec-2007  0.1  RKW Original
-*	03-Jan-2008  0.4  RKW - Renamed all ISRs for consistancy across all
+*	03-Jan-2008  0.2  RKW - Renamed all ISRs for consistancy across all
 *	                  modules of the new robot controller code.
 *
 *******************************************************************************/
 
-#include <p18cxxx.h>
+#include "ifi_frc.h"
 #include "timers.h"
 
 /*******************************************************************************
